@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wikilab brand kit</title>
+<meta name="claude:search" content="Brand kit for wikilab, a homelab guide, built on the Host39 palette. It shows the field notebook logo, the wordmark and lockups, the Lab sage accent with light and dark values and contrast, typography, icon sizes and usage rules. Laid out like a wiki article on a calm ink and off-white palette, similar to a product style guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a product style guide for colleagues, calm and exact
+   IDEA the brand guide is itself a wikilab article: breadcrumb, contents, callouts, code
+   PICTURE an ink band with the field notebook icon large beside a wikilab page drawn in the brand
+   COLOUR Host39 paper ground, ink band, Lab sage accent, ember only as the power dot
+   TYPE Outfit 600 headings, Inter body, JetBrains Mono code
+   LAYOUT laptop: title, then full-width ink band (icon | page mock); phone: title, icon, mock stacked */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#1B242C);--sf:light-dark(#FFFFFF,#23303A);--ink:light-dark(#23303A,#E8E4DC);--mut:light-dark(#5B6670,#A9B4BD);--line:light-dark(#DCE3E8,#33414D);--acc:light-dark(#3D6B55,#8EC3A7);--soft:light-dark(#E7EFE9,#24352D);--code:light-dark(#EEF1F3,#151D24);--band:#23303A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,5vw,50px);text-wrap:balance}
+h2{font-size:28px;margin-bottom:6px}
+h3{font-size:19px}
+p{margin:.4em 0}
+a{color:var(--acc)}
+code,pre{font:14px/1.55 'JetBrains Mono',ui-monospace,monospace}
+code{background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.top{padding-bottom:20px}
+.crumb{color:var(--mut);font-size:14px;margin-bottom:14px}
+.lede{font-size:18px;max-width:62ch;margin-top:14px}
+.lk{height:52px;display:block;margin-bottom:22px}
+.lk-d{display:none}
+:root[data-theme=dark] .lk-l{display:none}:root[data-theme=dark] .lk-d{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lk-l{display:none}:root:not([data-theme=light]) .lk-d{display:block}}
+.toc{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:15px;margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.toc a{text-decoration:none;font-weight:500}
+.hero{background:var(--band);color:#F7F5F0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero figure{margin:0;text-align:center}
+.hero img.hero{width:min(100%,320px);filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.hero figcaption{color:#A9B4BD;font-size:14px;margin-top:14px}
+.mock{background:#F7F5F0;color:#23303A;border-radius:14px;display:grid;grid-template-columns:150px minmax(0,1fr);overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.3);font-size:14px;color-scheme:light}
+.mock nav{background:#FFFFFF;border-right:1px solid #DCE3E8;padding:16px 14px;display:flex;flex-direction:column;gap:7px}
+.mock nav .brand{display:flex;align-items:center;gap:7px;font:600 16px Outfit,sans-serif;margin-bottom:8px}
+.mock nav .brand i{font-style:normal;color:#3D6B55}
+.mock nav span{color:#5B6670}.mock nav b{color:#3D6B55;font-weight:600}
+.mock main{padding:18px 20px}
+.mock h4{font:600 22px/1.15 Outfit,sans-serif;margin:2px 0 8px;letter-spacing:-.02em}
+.mock .meta{color:#5B6670;font-size:12.5px}
+.mock a{color:#3D6B55;font-weight:500}
+.mock .tip{background:#E7EFE9;border-left:3px solid #3D6B55;border-radius:6px;padding:8px 10px;margin:10px 0}
+.mock pre{background:#EEF1F3;border-radius:8px;padding:9px 11px;margin:0;font-size:12.5px;overflow-x:auto}
+.mock .btn{display:inline-block;background:#3D6B55;color:#F7F5F0;border-radius:7px;padding:6px 12px;font-weight:600;margin-top:10px}
+section{border-top:1px solid var(--line)}
+.intro{color:var(--mut);max-width:64ch;margin-bottom:22px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.opt{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:18px}
+.opt.pick{border:2px solid var(--acc)}
+.opt p{color:var(--mut);font-size:15px}
+.sizes{display:flex;align-items:flex-end;gap:14px;margin-bottom:14px}
+.i128{width:128px}.i96{width:96px}.i48{width:48px}.i32{width:32px}.i16{width:16px}
+.tag{font:600 12.5px Inter,sans-serif;background:var(--soft);color:var(--acc);border-radius:20px;padding:2px 9px;vertical-align:3px;letter-spacing:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tile{border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:22px;align-items:flex-start;border:1px solid var(--line)}
+.tile img{max-width:100%;height:auto}
+.tile.l{background:#F7F5F0}.tile.d{background:#1B242C;border-color:#1B242C}
+.tile .cap{font-size:14px;color:#5B6670}.tile.d .cap{color:#A9B4BD}
+.vars{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}
+.vars figure{margin:0;font-size:14px;color:var(--mut);text-align:center}
+.vars figure.dk{background:#1B242C;border-radius:14px;padding:10px 10px 4px;color:#A9B4BD}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mut);font-size:13.5px;border-bottom:1px solid var(--line);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:middle}
+.nw{white-space:nowrap}
+.sw{display:inline-block;width:22px;height:22px;border-radius:6px;vertical-align:-6px;margin-right:8px;box-shadow:inset 0 0 0 1px rgba(127,127,127,.35)}
+.callout{border-radius:10px;padding:12px 14px;margin-top:16px;max-width:70ch}
+.callout.tip{background:var(--soft);border-left:3px solid var(--acc)}
+.callout.note{background:light-dark(#EEF2F5,#26323C);border-left:3px solid var(--mut)}
+.callout.caution{background:light-dark(#FBEAE4,#3A2B27);border-left:3px solid #E07A5F;color:light-dark(#9E4A30,#F0937A)}
+.type{display:grid;gap:14px}
+.type .row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}
+.type .row small{color:var(--mut);font-size:13.5px}
+.mask{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.mask .m{position:relative;width:180px;height:180px}
+.mask .m img{width:100%;border-radius:0}
+.mask .m:after{content:"";position:absolute;inset:10%;border:2px dashed #E07A5F;border-radius:50%}
+.codehead{display:flex;justify-content:space-between;align-items:center;margin:18px 0 6px;font-weight:600;font-size:15px}
+button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+pre{background:var(--code);border-radius:10px;padding:14px 16px;margin:0;overflow-x:auto}
+ul.rules{padding-left:20px;max-width:70ch}ul.rules li{margin:6px 0}
+.tab{display:inline-flex;align-items:center;gap:8px;background:var(--sf);border:1px solid var(--line);border-radius:10px 10px 0 0;padding:9px 14px;font-size:14px}
+@media(max-width:900px){.opts{grid-template-columns:minmax(0,1fr)}.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px}.opt .sizes{grid-row:span 2;flex-direction:column;align-items:center;margin:0}.opt .i128{width:96px}}
+@media(max-width:760px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}.hero img.hero{width:200px}}
+@media(max-width:600px){.mock{grid-template-columns:minmax(0,1fr)}.mock nav{flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid #DCE3E8}.mock nav .brand{width:100%;margin:0}.type .row{grid-template-columns:minmax(0,1fr);gap:2px}.opt{display:block}.opt .sizes{flex-direction:row;align-items:flex-end;margin-bottom:12px}table{font-size:13px}td,th{padding:7px 5px}.tile{padding:18px}}
+.social{display:grid;grid-template-columns:160px minmax(0,1fr);gap:18px;margin-top:12px;align-items:start}.social img{width:100%;border-radius:12px;border:1px solid var(--line)}.av img{border-radius:50%}.social span{display:block;font-size:13.5px;color:var(--mut);margin-top:6px}@media(max-width:600px){.social{grid-template-columns:minmax(0,1fr)}.av{max-width:140px}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+{{LOCKUP}}{{LOCKUP_D}}
+<div class="crumb">Host39 / wikilab / Brand</div>
+<h1>wikilab brand kit</h1>
+<p class="lede">The guide to how the homelab is built and run gets a field notebook for a logo: the lab's own log, closed with a sage band. It keeps the Host39 tile, Ink, Paper and power dot, and adds one colour of its own, Lab sage.</p>
+<nav class="toc" aria-label="Contents"><a href="#logo">The mark</a><a href="#files">Logo files</a><a href="#colour">Colour</a><a href="#type">Type</a><a href="#icons">Icons</a><a href="#rules">Usage</a><a href="#kit">Files</a></nav>
+</div></header>
+
+<div class="band hero"><div class="wrap">
+<figure>{{HERO}}<figcaption>The field notebook on the Host39 tile</figcaption></figure>
+<div class="mock" aria-label="A wikilab page drawn in the brand">
+<nav><div class="brand">{{FAV16}}wiki<i>lab</i></div><span>Start here</span><span>Hardware</span><b>Networking</b><span>Storage</span><span>Backups</span><span>Services</span></nav>
+<main><div class="meta">Networking / Tailscale · sample page</div><h4>Joining a new node to the tailnet</h4>
+<p>Every machine in the lab joins the tailnet before anything else. See <a href="#mock">firewall rules</a> for the ports it opens.</p>
+<div class="tip"><b>Tip.</b> Tag the node before you approve it, so its ACLs apply on first boot.</div>
+<pre>tailscale up --advertise-tags=tag:lab</pre>
+<span class="btn">Edit this page</span></main>
+</div>
+</div></div>
+
+<section class="band" id="logo"><div class="wrap">
+<h2>The mark</h2>
+<p class="intro">A closed field notebook: a Paper cover with a Mist spine, a label, a sage elastic band and a ribbon marker. It sits on the Badge's tile (corner radius a quarter of the width) with the Ember power dot in the same corner, so wikilab reads as Host39 from across a dashboard. Chosen from twelve samples over two rounds.</p>
+<div class="opts">{{OPTIONS}}</div>
+<div class="callout tip"><b>Small sizes.</b> From 48 px down, use the favicon form: a bigger book, a wider band and a plain label bar, with no ribbon, so it still reads as a notebook in a browser tab.</div>
+</div></section>
+
+<section class="band" id="files"><div class="wrap">
+<h2>Wordmark and lockups</h2>
+<p class="intro">"wikilab" is set in Outfit SemiBold and kept lowercase, with "lab" in Lab sage, the same move as "39" in Ember on the Host39 wordmark. Lockups are 104 px tall like the org lockup; the -white files are for dark backgrounds. All text is outlined, so no fonts are needed.</p>
+<div class="grid2">
+<div class="tile l">{{L1}}<span class="cap">On light: wikilab-lockup.svg</span></div>
+<div class="tile d">{{L3}}<span class="cap">On dark: the -white files use the Paper tile</span></div>
+<div class="tile l">{{W1}}<span class="cap">wikilab-wordmark.svg</span></div>
+<div class="tile d">{{W2}}<span class="cap">wikilab-wordmark-dark.svg</span></div>
+</div>
+<div class="vars">
+<figure>{{V1}}<figcaption>Default</figcaption></figure>
+<figure class="dk">{{V2}}<figcaption>Light, for dark</figcaption></figure>
+<figure>{{V3}}<figcaption>One colour</figcaption></figure>
+<figure>{{V4}}<figcaption>Favicon, 16 to 48 px</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" id="colour"><div class="wrap">
+<h2>Colour</h2>
+<p class="intro">Lab sage is Host39 Sage deepened until it can carry text: a calm reading green for links, buttons and focus, while Ember stays the org's power dot. Ratios are WCAG contrast against the background of each theme.</p>
+<div class="scroll"><table><thead><tr><th>Token</th><th>Light</th><th>Dark</th><th>Use</th><th>Contrast</th></tr></thead><tbody>{{COLROWS}}</tbody></table></div>
+<div class="callout note"><b>Note.</b> Host39 Sage <code>#6FA287</code> is only 2.7:1 on Paper, so it stays in the logo's status lights and never sets text on light.</div>
+<div class="callout tip"><b>Tip callout.</b> Lab sage on its soft fill, 5.2:1 light and 6.5:1 dark.</div>
+<div class="callout caution"><b>Caution callout.</b> Ember Text deepened to <code>#9E4A30</code> so it passes 5.2:1 on its fill; <code>#F0937A</code> on dark, 5.9:1.</div>
+</div></section>
+
+<section class="band" id="type"><div class="wrap">
+<h2>Typography</h2>
+<p class="intro">The org pair, tuned for long reading, plus a mono for the commands and config the guide is full of.</p>
+<div class="type">
+<div class="row"><small>Page title<br>Outfit 600, 36/40</small><span style="font:600 36px/1.1 Outfit,sans-serif;letter-spacing:-.02em">Backups that actually restore</span></div>
+<div class="row"><small>Section<br>Outfit 600, 24/30</small><span style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:-.01em">Restic to the offsite box</span></div>
+<div class="row"><small>Body<br>Inter 400, 17/28, max 70ch</small><span style="font-size:17px;line-height:1.65">Each service writes to its own repository, so one bad snapshot never blocks the rest.</span></div>
+<div class="row"><small>Meta<br>Inter 500, 14</small><span style="font-weight:500;font-size:14px;color:var(--mut)">Last edited 3 December 2026 · 6 min read</span></div>
+<div class="row"><small>Code<br>JetBrains Mono 400, 14</small><code>restic -r sftp:backup:/restic snapshots</code></div>
+</div>
+</div></section>
+
+<section class="band" id="icons"><div class="wrap">
+<h2>Icons and favicon</h2>
+<div class="tab">{{FAV16}}Joining a new node · wikilab</div>
+<div class="scroll"><table><thead><tr><th></th><th>File</th><th>Use</th></tr></thead><tbody>{{ICONROWS}}</tbody></table></div>
+<div class="mask"><div class="m">{{MASK}}</div><p style="max-width:52ch">Maskable icon: full-bleed Ink square, the mark scaled to 76% so the book and the power dot sit inside the 80% safe circle (dashed) whatever shape Android cuts.</p></div>
+<h3 style="margin-top:26px">GitHub</h3>
+<div class="social"><div class="av">{{AVATAR}}<span>github-avatar-500.png</span></div><div class="bn">{{BANNER}}<span>banner-1280x640.png: repo Settings, General, Social preview</span></div></div>
+<div class="codehead">In the docs site's head<button type="button" data-c="h">Copy</button></div>
+<pre id="h">{{HEAD}}</pre>
+<div class="codehead">In site.webmanifest<button type="button" data-c="m">Copy</button></div>
+<pre id="m">{{MANIFEST}}</pre>
+</div></section>
+
+<section class="band" id="rules"><div class="wrap">
+<h2>Usage</h2>
+<ul class="rules">
+<li>The name is lowercase "wikilab", in running text too. The org is "Host39", with a capital H.</li>
+<li>Keep clear space of a quarter of the icon's width on every side.</li>
+<li>Smallest sizes: icon 16 px, with the favicon file below 48 px; lockup 120 px wide.</li>
+<li>Use the files as they are. Don't stretch, rotate, recolour, outline, or add shadows or gradients.</li>
+<li>The sage band always runs top to bottom near the right edge of the cover, and the label stays empty: no text inside the mark.</li>
+<li>The power dot is always Ember and always in the top right corner. Nothing else in wikilab uses Ember as a fill.</li>
+<li>On dark backgrounds use the -white lockups and the light icon; never put the Ink tile straight on Ink.</li>
+<li>In the docs, Lab sage marks what can be clicked. Don't use it for decoration or for headings.</li>
+</ul>
+</div></section>
+
+<section class="band" id="kit"><div class="wrap">
+<h2>Files</h2>
+<p class="intro">Saved in the project folder. The SVGs are drawn from one geometry by the build script, so change the script rather than the files.</p>
+<pre>{{FILES}}</pre>
+</div></section>
+<script>
+{
+for(const b of document.querySelectorAll('button[data-c]')){
+  b.addEventListener('click',async()=>{
+    const t=document.getElementById(b.dataset.c).textContent;
+    try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}
+    setTimeout(()=>{b.textContent='Copy'},1600);
+  });
+}
+}
+</script>
+</body>
+</html>

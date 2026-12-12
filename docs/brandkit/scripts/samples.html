@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wikilab logo samples</title>
+<meta name="claude:search" content="Six sample logos for wikilab, a homelab guide under the Host39 brand, to pick one from. Each 2D icon sits on the Host39 ink tile with its ember power dot and is shown large, on a dark ground with the name, and at favicon sizes. Like a logo concept board.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a concept board for one person to choose from
+   IDEA a designer's pin-up board of six numbered logo concepts
+   PICTURE the six icons themselves, large, each also on dark and at small sizes
+   COLOUR Host39 paper ground, ink tiles, Lab sage for the pick, ember only in the logos
+   TYPE Outfit 600 + Inter
+   LAYOUT three columns on a laptop, two at 720px, one on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#1B242C);--sf:light-dark(#FFFFFF,#23303A);--ink:light-dark(#23303A,#E8E4DC);--mut:light-dark(#5B6670,#A9B4BD);--line:light-dark(#DCE3E8,#33414D);--acc:light-dark(#3D6B55,#8EC3A7);--soft:light-dark(#E7EFE9,#24352D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:Outfit,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:21px;margin-top:14px}
+.lede{font-size:18px;max-width:64ch;margin:12px 0 0;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.c{position:relative;background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:18px}
+.c.pick{border:2px solid var(--acc)}
+.num{position:absolute;top:14px;left:16px;font:600 15px Outfit,sans-serif;width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.big{width:100%;max-width:170px;margin:18px auto 0;display:block}
+.dk{background:#1B242C;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px}
+.mid{width:64px}.wm{font:600 22px Outfit,sans-serif;color:#F7F5F0;letter-spacing:-.01em}.wm i{font-style:normal;color:#8EC3A7}
+.sm{display:flex;align-items:flex-end;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.sm span{font-size:13.5px;color:var(--mut);margin-left:auto}
+.c p{color:var(--mut);font-size:15px;margin:6px 0 0}
+.tag{font:600 12.5px Inter,sans-serif;background:var(--soft);color:var(--acc);border-radius:20px;padding:2px 9px;vertical-align:3px;letter-spacing:0}
+.foot{margin-top:24px;color:var(--mut);font-size:15px;max-width:70ch}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<main class="band"><div class="wrap">
+<h1>wikilab logo samples</h1>
+<p class="lede">Six directions for the homelab guide. All keep the Host39 tile and the Ember power dot in the Badge's corner, so wikilab reads as part of the family. Pick one by number and the full kit gets built around it.</p>
+<div class="grid">{{CARDS}}</div>
+<p class="foot">The sage in each mark is Host39 Sage; the "lab" in the name uses Lab sage, a deeper version that passes contrast as text.</p>
+</div></main></body></html>
