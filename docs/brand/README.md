@@ -1,6 +1,6 @@
 # wikilab brand kit
 
-v1, December 2026. A product kit for wikilab, the complete, thorough guide to how this homelab is built and run. It sits under the Host39 org kit (`host39/.github`, `brandkit/`): same Ink, Paper, Ember power dot, Outfit and Inter, plus one product accent, Lab sage.
+v1, December 2026. A product kit for wikilab, the complete, thorough guide to how this homelab is built and run. It sits under the Host39 org kit (`host39/.github`, `docs/brand/`): same Ink, Paper, Ember power dot, Outfit and Inter, plus one product accent, Lab sage.
 
 ## Logo
 
