@@ -1,6 +1,6 @@
-# wikilab brand kit
+# wikilab Brand Kit
 
-v1, December 2026. A product kit for wikilab, the complete, thorough guide to how this homelab is built and run. It sits under the Host39 org kit (`host39/.github`, `docs/brand/`): same Ink, Paper, Ember power dot, Outfit and Inter, plus one product accent, Lab sage.
+The brand for **wikilab**, a community-maintained getting-started guide to homelabs. It sits under the Host39 org kit (`host39/.github`, `docs/brand/`): same Ink, Paper, Ember power dot, Outfit and Inter, plus one product accent, Lab sage.
 
 ## Logo
 
@@ -19,9 +19,8 @@ The mark is a closed field notebook: a Paper cover with a Mist spine, an empty l
 - `icons`: `icon-16` to `icon-1024` (16 to 48 use the favicon form), `favicon.ico` (16, 32, 48), `favicon.svg`, `apple-touch-icon-180`, `android-chrome-192` and `-512`, `maskable-192` and `-512`.
 - `social`: `github-avatar-500.png` (repo or org picture) and `banner-1280x640` (repo social preview, README header).
 - `colors`: `wikilab-tokens.css` (light and dark CSS variables), `tokens.json`, `palette.png`.
-- `options`: the twelve samples from the two review rounds, for the record.
 
-## Quick use
+## Quick Use
 
 Repo social preview: Settings, General, Social preview, upload `social/banner-1280x640.png`.
 
@@ -39,7 +38,7 @@ Docs site `<head>`:
 ## Colors
 
 | Name | Light | Dark | Use |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Lab sage | #3D6B55 | #8EC3A7 | Links, buttons, focus, "lab" in the wordmark (5.6:1 on Paper, 7.9:1 on #1B242C) |
 | Lab sage hover | #2F5644 | #A6D3BA | Hover and pressed |
 | On accent | #F7F5F0 | #1B242C | Text on a Lab sage fill |
@@ -64,4 +63,4 @@ Outfit 600 for headings and the wordmark, Inter for body text (17 px, about 70 c
 - The power dot is always Ember and always in the top right corner.
 - Don't stretch, rotate, recolour, outline, or add shadows or gradients.
 
-`scripts/build_kit.py` writes every logo, icon, banner and swatch file from one geometry (needs fonttools, uharfbuzz, cairosvg, pillow and the Outfit and Inter fonts). `scripts/gen_page2.py` builds the review page.
+`scripts/build_kit.py` writes every logo, icon, banner and swatch file from one geometry (needs fonttools, uharfbuzz, cairosvg, pillow and the Outfit and Inter fonts).
