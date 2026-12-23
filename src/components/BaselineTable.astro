@@ -1,0 +1,91 @@
+---
+import { getCollection } from "astro:content";
+import { count, performance } from "@/data/performance";
+
+interface Props {
+  show: "servers" | "load" | "desktop" | "helpers";
+}
+
+const { show } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const pages = (await getCollection("docs")).filter(({ data }) => data.tool?.baseline);
+const measured = Object.keys(performance.apps);
+const missing = measured.filter((name) => !pages.some(({ data }) => data.tool?.baseline === name));
+if (missing.length > 0) throw new Error(`No page shows the baseline of ${missing.join(", ")}`);
+
+const HEADINGS = {
+  servers: ["Idle MB", "Peak MB", "After MB", "First Start ms", "Start ms", "Program MB", "Database MB"],
+  load: ["Test Data", "Requests", "Each Second", "Typical ms", "Slowest 1% ms", "CPU %", "CPU Each ms"],
+  desktop: ["Memory MB", "Without Engine MB", "CPU %", "Window ms", "Download MB", "Installed MB"],
+  helpers: ["Program", "Memory MB", "CPU %", "Size MB"],
+};
+
+/** Units are in the headings, so that the tables fit. */
+const size = (value: number) => String(value < 10 ? Number(value.toFixed(1)) : Math.round(value));
+
+const rows = pages
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, "en"))
+  .flatMap(({ id, data }) => {
+    const { server, desktop, helpers = [] } = performance.apps[data.tool!.baseline!]!;
+    const cells: string[][] = [];
+    if (show === "servers" && server) {
+      cells.push([
+        size(server.idleMb),
+        size(server.peakMb),
+        size(server.afterMb),
+        count(Math.round(server.firstStartMs)),
+        count(Math.round(server.startMs)),
+        size(server.programMb),
+        server.databaseMb ? server.databaseMb.map(size).join(" / ") : "None",
+      ]);
+    }
+    if (show === "load" && server) {
+      cells.push([
+        server.data,
+        server.requests,
+        count(server.requestsPerSecond),
+        count(Math.round(server.medianMs)),
+        count(Math.round(server.slowestPercentMs)),
+        String(server.heavyCpuPercent),
+        String(server.cpuMsPerRequest),
+      ]);
+    }
+    if (show === "desktop" && desktop) {
+      cells.push([
+        size(desktop.memoryMb),
+        size(desktop.ownProcessMb),
+        String(desktop.cpuPercent),
+        count(Math.round(desktop.windowMs)),
+        size(desktop.packageMb),
+        size(desktop.installedMb),
+      ]);
+    }
+    if (show === "helpers") {
+      for (const helper of helpers) {
+        cells.push([
+          helper.kind,
+          size(helper.memoryMb),
+          String(helper.cpuPercent),
+          size(helper.programMb),
+        ]);
+      }
+    }
+    return cells.map((values) => ({ href: `${base}/${id}/`, title: data.title, values }));
+  });
+---
+
+<table class="baseline">
+  <thead>
+    <tr><th>App</th>{HEADINGS[show].map((heading) => <th>{heading}</th>)}</tr>
+  </thead>
+  <tbody>
+    {
+      rows.map(({ href, title, values }) => (
+        <tr>
+          <td><a href={href}>{title}</a></td>
+          {values.map((value) => <td>{value}</td>)}
+        </tr>
+      ))
+    }
+  </tbody>
+</table>

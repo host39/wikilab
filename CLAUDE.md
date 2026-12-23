@@ -7,8 +7,8 @@ wikilab is a public, static documentation site about homelabs, built with Astro 
 ## Content Rules
 
 - **Never invent an opinion or a number.** `verdict` is written by the owner only. `measurements` holds measured results with a public method, never estimates or makers' claims. Leave them out when they do not exist.
-- Tools come from the public [host39/infraflow](https://github.com/host39/infraflow) only. Never name a private repository, a real host, address, domain or person, or a tool that is only used privately.
-- Check a fact in the maker's documentation or in infraflow before writing it, and link specific claims to that source. Avoid versions and prices, which go stale.
+- Tools come from the public [host39/infraflow](https://github.com/host39/infraflow), and from the owner's own public repositories (`tools/apps/`). Never name a private repository, a real host, address, domain or person, or a tool that is only used privately.
+- Check a fact in the maker's documentation, the app's repository or infraflow before writing it, and link specific claims to that source. Avoid versions and prices, which go stale.
 - Write for a beginner, in short sentences. No em-dashes and no lead-in phrase that ends in a colon. "homelab" is one word, "wikilab" and "infraflow" are lowercase in running text, and headings use title case.
 - Tool pages keep the five sections that `scripts/check-content.mjs` checks.
 - The site loads nothing from other hosts.

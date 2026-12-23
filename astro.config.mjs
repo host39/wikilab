@@ -49,6 +49,7 @@ export default defineConfig({
           items: [
             { slug: "tools", label: "All Tools" },
             ...[
+              ["The Owner's Own Apps", "apps"],
               ["Photos and Media", "media"],
               ["Files and Documents", "files"],
               ["Calendars, Notes and Planning", "planning"],
@@ -63,7 +64,7 @@ export default defineConfig({
             })),
           ],
         },
-        { label: "About", items: ["about/how-pages-are-written", "about/contribute"] },
+        { label: "About", items: ["about/how-pages-are-written", "about/performance-baseline", "about/contribute"] },
       ],
     }),
   ],

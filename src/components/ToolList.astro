@@ -24,7 +24,7 @@ if (pages.length === 0) throw new Error(`No tool pages in ${prefix}`);
           <td><a href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/${id}/`}>{data.title}</a></td>
           <td>
             {data.description}
-            {(data.tool?.measurements.length ?? 0) > 0 && <strong> Measured.</strong>}
+            {(data.tool?.baseline || (data.tool?.measurements.length ?? 0) > 0) && <strong> Measured.</strong>}
             {data.tool?.verdict && <strong> Reviewed by the owner.</strong>}
           </td>
         </tr>

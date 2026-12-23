@@ -1,0 +1,39 @@
+---
+title: Habits
+description: "A habit tracker for daily routines and flexible weekly goals."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/habits
+  runsWith: ["PostgreSQL"]
+  baseline: habits
+  notMeasured:
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Habits tracks daily routines, chosen weekdays, repeating intervals and goals such as three times a week. It shows streaks and statistics.
+
+## Strengths
+
+- It works on one device [without a server](https://github.com/host39/habits/blob/main/README.md#status). The hosted version adds accounts and sync.
+- You can [download your data](https://github.com/host39/habits/blob/main/README.md#status) as CSV or JSON.
+
+## Limits
+
+- Reminders appear only [while Habits is open](https://github.com/host39/habits/blob/main/README.md#status).
+- Without a server, the data is stored in the browser or the app. Clearing the site data removes it, so [download a copy first](https://github.com/host39/habits/blob/main/README.md#status).
+- The license allows [noncommercial use only](https://github.com/host39/habits/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

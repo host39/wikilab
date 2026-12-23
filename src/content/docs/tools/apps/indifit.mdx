@@ -1,0 +1,39 @@
+---
+title: Indifit
+description: "Nutrition, ingredients and test results of food sold in India."
+tool:
+  license: "MIT"
+  source: https://github.com/atb00ker/indifit
+  runsWith: ["PostgreSQL"]
+  baseline: indifit
+  notMeasured:
+    - "Sending products in heavy use. The server limits how many one person can send, so the test only reads."
+    - "The browser extension."
+    - "The Android app. It needs a phone or an emulator."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Indifit finds packaged and fresh food by name, brand or barcode. It shows ingredients, nutrition, and news and independent tests with links to their sources.
+
+## Strengths
+
+- A product without a test is [shown as untested](https://github.com/atb00ker/indifit/blob/main/docs/product/coverage.md), not as passed.
+- People can send products and corrections, and [moderators review them](https://github.com/atb00ker/indifit/blob/main/README.md) before they appear.
+
+## Limits
+
+- It cannot [recognize a product from a photo](https://github.com/atb00ker/indifit/blob/main/docs/product/coverage.md). It needs the name or the barcode.
+- It covers food sold in India only.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

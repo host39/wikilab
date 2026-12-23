@@ -1,0 +1,37 @@
+---
+title: SSHable
+description: "Keeps SSH connections open so the terminal does not ask for passwords."
+tool:
+  license: "MIT"
+  source: https://github.com/host39/sshable
+  baseline: sshable
+  notMeasured:
+    - "Memory and CPU with open connections. Only the first screen was measured."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+SSHable remembers how to sign in to every machine. It keeps an SSH connection open for each one you switch on, so the `ssh` command goes through without a password, code or key.
+
+## Strengths
+
+- Everything is in [one encrypted file](https://github.com/host39/sshable/blob/main/README.md) on your own computer. There is no server.
+- It [locks](https://github.com/host39/sshable/blob/main/docs/locking.md) before sleep, when the screen locks and after a while without use.
+
+## Limits
+
+- It runs on Linux only for now. macOS [is planned](https://github.com/host39/sshable/blob/main/README.md).
+- The downloads are [not signed](https://github.com/host39/sshable/blob/main/README.md#install). Compare their checksums.
+- Security keys are [not tried on a physical key yet](https://github.com/host39/sshable/blob/main/docs/product/coverage.md).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

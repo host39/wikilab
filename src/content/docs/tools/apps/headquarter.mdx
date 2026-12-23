@@ -1,0 +1,40 @@
+---
+title: Headquarter
+description: "One page for the apps, devices and logs of a homelab."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/headquarter
+  runsWith: ["PostgreSQL"]
+  baseline: headquarter
+  notMeasured:
+    - "The agents for routers with OpenWrt, Android, Windows and macOS. The agent in the table is the one for Linux on x86-64."
+    - "The agent while it collects logs."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Headquarter is a control room for a homelab. A small program on each device, called the agent, reports its health to a central page that also links to your apps.
+
+## Strengths
+
+- The agent has versions for [Linux, OpenWrt, Android and Windows](https://github.com/host39/headquarter/blob/main/README.md).
+- Each app has [an access level](https://github.com/host39/headquarter/blob/main/README.md#1-app-launcher-the-portal), so guests and administrators see different things.
+
+## Limits
+
+- It is in [early development](https://github.com/host39/headquarter/blob/main/README.md). Container actions, uptime history and alerting are not built yet.
+- The license allows [noncommercial use only](https://github.com/host39/headquarter/blob/main/LICENSE).
+
+## Performance
+
+The test data stands for 20 devices that reported for a week.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

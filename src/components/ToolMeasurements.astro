@@ -1,12 +1,22 @@
 ---
+import AppBaseline from "@/components/AppBaseline.astro";
 import { currentTool, formatDate } from "@/components/current-tool";
 
-const { measurements } = currentTool(Astro.locals);
+const { baseline, measurements, notMeasured, source } = currentTool(Astro.locals);
 ---
 
+{baseline && <AppBaseline app={baseline} source={source} />}
+{
+  notMeasured.length > 0 && (
+    <>
+      <p><strong>Not measured</strong></p>
+      <ul>{notMeasured.map((what) => <li>{what}</li>)}</ul>
+    </>
+  )
+}
 {
   measurements.length === 0 ? (
-    <p class="unwritten">Not measured yet. Numbers appear here only after a test that anyone can repeat.</p>
+    !baseline && <p class="unwritten">Not measured yet. Numbers appear here only after a test that anyone can repeat.</p>
   ) : (
     <table>
       <thead>

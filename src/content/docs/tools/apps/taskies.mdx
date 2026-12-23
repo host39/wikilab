@@ -1,0 +1,42 @@
+---
+title: Taskies
+description: "A to-do list for the web, Linux and Android that works offline."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/taskies
+  runsWith: ["PostgreSQL"]
+  baseline: taskies
+  notMeasured:
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Taskies plans your day with projects, subtasks, labels, repeating tasks, reminders and a calendar. It keeps everything on the device, and syncs through your own server when you want that.
+
+## Strengths
+
+- The apps work without a server and without a connection, and [you can connect a server later](https://github.com/host39/taskies/blob/main/README.md#get-started).
+- [Optional end-to-end encryption](https://github.com/host39/taskies/blob/main/docs/e2ee.md) keeps titles, notes and dates unreadable for the server.
+- The apps talk only to the servers you connect. [There are no analytics or crash reports](https://github.com/host39/taskies/blob/main/docs/privacy.md).
+
+## Limits
+
+- With encryption on, the links to other apps [have to be disconnected first](https://github.com/host39/taskies/blob/main/docs/e2ee.md).
+- The server still sees [some details of an encrypted account](https://github.com/host39/taskies/blob/main/docs/e2ee.md#what-the-server-sees), such as how many records there are and when they change.
+- The license allows [noncommercial use only](https://github.com/host39/taskies/blob/main/LICENSE).
+
+## Performance
+
+Heavy use here includes full syncs, which send every task at once. That makes one request cost more than in most of the other apps.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

@@ -25,14 +25,19 @@ const verdict = z.object({
 
 const tool = z.object({
   license: z.string(),
-  website: z.url(),
+  /** The makers' website. Left out when the source code is all there is. */
+  website: z.url().optional(),
   source: z.url(),
-  /** Folder or file in host39/infraflow that sets the tool up. */
-  infraflow: z.string(),
+  /** Folder or file in host39/infraflow that sets the tool up. Left out for the owner's own apps, which are not in it. */
+  infraflow: z.string().optional(),
   /** Off in infraflow's example until somebody switches it on. */
   offByDefault: z.boolean().default(false),
   /** Other services infraflow starts for it. */
   runsWith: z.array(z.string()).default([]),
+  /** Name in src/data/performance.json, for an app that is part of the performance baseline. */
+  baseline: z.string().optional(),
+  /** What the baseline does not cover for this app. */
+  notMeasured: z.array(z.string()).default([]),
   measurements: z.array(measurement).default([]),
   verdict: verdict.optional(),
 });

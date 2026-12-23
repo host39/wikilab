@@ -1,0 +1,42 @@
+---
+title: Fairshare
+description: "Split bills with friends, flatmates and trips."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/fairshare
+  runsWith: ["PostgreSQL"]
+  baseline: fairshare
+  notMeasured:
+    - "Adding expenses in heavy use. The server limits how many one person can add, so the test only reads."
+    - "The Android app. It needs a phone or an emulator."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Fairshare keeps track of who paid and who owes whom. It splits costs equally, by amount, by percentage or item by item, and works out the fewest payments to settle up.
+
+## Strengths
+
+- It works [on one device without an account](https://github.com/host39/fairshare/blob/main/README.md#how-it-works), and on a server when a group wants to share.
+- Amounts are [stored as whole numbers](https://github.com/host39/fairshare/blob/main/README.md#features), so balances add up to the cent.
+
+## Limits
+
+- Whoever runs the server [can read the expenses on it](https://github.com/host39/fairshare/blob/main/docs/HOSTING.md#do-you-need-a-server).
+- A server needs [a mailbox that can send email](https://github.com/host39/fairshare/blob/main/docs/HOSTING.md#with-docker), because people sign in with a code instead of a password.
+- [Nothing is released yet](https://github.com/host39/fairshare/blob/main/README.md#get-started).
+- The license allows [noncommercial use only](https://github.com/host39/fairshare/blob/main/LICENSE).
+
+## Performance
+
+The makers say [1 CPU and 1 GB of memory](https://github.com/host39/fairshare/blob/main/docs/HOSTING.md#with-docker) is plenty for the whole setup.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

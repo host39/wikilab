@@ -1,0 +1,84 @@
+---
+import { formatDate } from "@/components/current-tool";
+import { appResult, count, duration, megabytes, performance } from "@/data/performance";
+
+interface Props {
+  /** Key in src/data/performance.json. */
+  app: string;
+  /** Repository, to link the measured commit. */
+  source: string;
+}
+
+const { app, source } = Astro.props;
+const { commit, server, desktop, helpers = [] } = appResult(app);
+const method = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/about/performance-baseline/`;
+
+const tables: { title: string; rows: [string, string][] }[] = [];
+if (server) {
+  const rows: [string, string][] = [
+    ["Memory while nobody uses it", megabytes(server.idleMb)],
+    ["Highest memory in heavy use", megabytes(server.peakMb)],
+    ["Requests answered in heavy use", `${count(server.requestsPerSecond)} a second`],
+    ["Typical answer in heavy use", duration(server.medianMs)],
+    ["Slowest 1% of answers in heavy use", `${duration(server.slowestPercentMs)} or more`],
+    ["CPU time for one request", `${server.cpuMsPerRequest} ms`],
+    ["Start, until it answers", duration(server.startMs)],
+    ["Size of the program", megabytes(server.programMb)],
+  ];
+  if (server.databaseMb) {
+    const [empty, filled] = server.databaseMb.map(megabytes);
+    rows.push(["Database, empty and with the test data", `${empty} and ${filled}`]);
+  }
+  rows.push(["Test data", server.data], ["Requests in heavy use", server.requests]);
+  tables.push({ title: "Server", rows });
+}
+if (desktop) {
+  tables.push({
+    title: "Linux app",
+    rows: [
+      ["Memory at the first screen", megabytes(desktop.memoryMb)],
+      ["Of that, the app without the browser engine", megabytes(desktop.ownProcessMb)],
+      ["CPU at the first screen", `${desktop.cpuPercent}% of one core`],
+      ["Window appears after", duration(desktop.windowMs)],
+      ["Download, and size when installed", `${megabytes(desktop.packageMb)} and ${megabytes(desktop.installedMb)}`],
+    ],
+  });
+}
+for (const helper of helpers) {
+  tables.push({
+    title: helper.kind,
+    rows: [
+      ["Memory while waiting", megabytes(helper.memoryMb)],
+      ["CPU while waiting", `${helper.cpuPercent}% of one core`],
+      ["Size of the program", megabytes(helper.programMb)],
+    ],
+  });
+}
+---
+
+{
+  tables.map(({ title, rows }) => (
+    <table>
+      <thead>
+        <tr><th>{title}</th><th>Result</th></tr>
+      </thead>
+      <tbody>
+        {rows.map(([what, value]) => <tr><td>{what}</td><td>{value}</td></tr>)}
+      </tbody>
+    </table>
+  ))
+}
+<p>
+  Measured once, on {formatDate(new Date(performance.date))}, on a cloud machine with {
+    performance.machine.cores
+  } cores.{" "}
+  {
+    commit && (
+      <>
+        {server ? "The server" : "The program"} was built from commit{" "}
+        <a href={`${source}/commit/${commit}`}><code>{commit}</code></a>.{" "}
+      </>
+    )
+  }
+  <a href={method}>How it was measured, and all apps side by side</a>.
+</p>

@@ -19,3 +19,6 @@ Added by the owner on 23 December 2026: wikilab is also the documentation home o
 the homelab, with a page for each tool in the public
 [infraflow](https://github.com/host39/infraflow) that covers performance, pros
 and cons.
+
+Also added on 23 December 2026: the owner's own public apps, each with its page in
+`tools/apps`, and their performance baseline in `about/performance-baseline`.

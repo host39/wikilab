@@ -1,0 +1,42 @@
+---
+title: NetworthDB
+description: "Bank accounts, statements and other personal finances in one place."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/networthdb
+  runsWith: ["PostgreSQL"]
+  baseline: networthdb
+  notMeasured:
+    - "Reading bank statements."
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+NetworthDB collects accounts, transactions and bank statements, and shows cash flow, spending and net worth over time.
+
+## Strengths
+
+- It [reads statements](https://github.com/host39/networthdb/blob/main/docs/statements.md) from several banks, so you type less.
+- [End-to-end encryption](https://github.com/host39/networthdb/blob/main/docs/encryption.md) can close an account to everyone else, including whoever runs the server.
+
+## Limits
+
+- The statement readers were [never checked against a real statement](https://github.com/host39/networthdb/blob/main/docs/statements.md). Compare the first import of each account with the original.
+- An encrypted account [no longer opens on the web](https://github.com/host39/networthdb/blob/main/docs/encryption.md#turn-it-on), only in the Linux and Android apps.
+- If every way to unlock an encrypted account is lost, [nobody can bring the books back](https://github.com/host39/networthdb/blob/main/docs/encryption.md#turn-it-on).
+- It is [being rebuilt](https://github.com/host39/networthdb/blob/main/README.md), and data from the earlier version [is not taken over](https://github.com/host39/networthdb/blob/main/docs/parity.md).
+- The license allows [noncommercial use only](https://github.com/host39/networthdb/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

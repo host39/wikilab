@@ -1,0 +1,74 @@
+---
+title: Performance Baseline
+description: Memory, speed and start time of the owner's own apps, how they were measured and what was not measured.
+tableOfContents:
+  maxHeadingLevel: 2
+---
+
+import { BaselineTable } from "@/components";
+
+These numbers show what [the owner's own apps](../../tools/#the-owners-own-apps) need while nobody uses them and under heavy use. A later run can show what a change cost.
+
+They come from **one run on one machine**, so small differences between two apps mean nothing. The apps do different work with different data. A slower app in these tables is not a worse one.
+
+## What Was Measured
+
+- **Idle** is a server that has just started and that nobody uses.
+- **Heavy use** is 32 connections for 30 seconds. Each sends the next request as soon as the last one was answered. Four of five requests read and one writes, except where a page says that the test only reads. A household causes far less than that.
+- **Peak** is the highest memory during heavy use, and **after** is what stays 20 seconds later.
+- **Start** is the time until the server answers. The first start also creates the tables of the database.
+- **CPU** counts one full core as 100%. A server could use two cores, so it can reach 200%.
+- **CPU each** is the processor time of the server for one request, without the database.
+
+No request failed in the heavy test of any server.
+
+## Servers
+
+All 18 servers together take about 272 MB while nobody uses them. They shared one PostgreSQL. It took 35 MB right after its start and at most 196 MB during the run, most of it cached data. That memory is not part of the table. The database column shows the size on disk, empty and with the test data.
+
+<BaselineTable show="servers" />
+
+## Servers in Heavy Use
+
+<BaselineTable show="load" />
+
+## Linux Apps
+
+The first screen of each app, with nothing open. These apps show their screens with the browser engine of the system, WebKitGTK, which takes most of the memory. **Without engine** is the app's own process.
+
+<BaselineTable show="desktop" />
+
+## Agents and MCP Servers
+
+Small programs beside a server, while they wait for work. An agent reports from a device. An MCP server lets an AI assistant use an app.
+
+<BaselineTable show="helpers" />
+
+## What Was Not Measured
+
+| Not measured | Why |
+| --- | --- |
+| Android, macOS and Windows apps | They need a phone, an emulator or another system |
+| Routers with OpenWrt | They need the hardware |
+| Proton Pack with a tunnel, ZTNET with a network | They need a Proton account and a real private network |
+| The firewall program of ZTNET on Linux | It needs cgroup v2, which the test machine did not have |
+| Copilot during an answer | It needs a model provider |
+| Linux apps during work | Only the first screen was measured. The machine had no graphics card, so a real desktop can differ |
+| Web apps in a browser | The memory depends on the browser |
+| A home server or a Raspberry Pi | Everything ran on one cloud machine. Expect longer times on small hardware |
+| The other tools on this site | They were not part of this test. Their pages say so |
+
+## How It Was Measured
+
+The machine was a cloud server with 4 cores of an Intel Xeon processor at 2.30 GHz and 16 GB of memory, on 23 December 2026. The [numbers are in this site's repository](https://github.com/host39/wikilab/blob/main/src/data/performance.json).
+
+1. Build the server from the commit on the app's page, as its Dockerfile does.
+2. Start it in a container on two cores, with PostgreSQL 18 on the third and the load generator on the fourth.
+3. Start it a second time and time it until its health check answers.
+4. Wait ten seconds, count the CPU time for 30 seconds, then read the resident memory.
+5. Fill in the test data and send the requests named in the table with [wrk](https://github.com/wg/wrk), on 32 connections for 30 seconds.
+6. Read the highest memory, and the memory again 20 seconds later.
+
+The Linux apps ran one at a time in a container with a virtual screen, from their `.deb` packages. Their memory adds up all processes of an app and counts shared parts once. The packages did not record the commit they were built from. The Headquarter agent was connected to a real Headquarter server and had sent its first report.
+
+The scripts that did this are not published, so a repeat needs these steps by hand.

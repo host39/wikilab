@@ -1,0 +1,41 @@
+---
+title: Morpheus
+description: "Sleep tracking with the Android phone you already have."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/morpheus
+  runsWith: ["PostgreSQL"]
+  baseline: morpheus
+  notMeasured:
+    - "The Android app, including what a night of recording costs in battery."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Morpheus records movement and light during the night and estimates when and how you slept. An optional server keeps a copy and shows your nights in a browser.
+
+## Strengths
+
+- The phone [does not need the server](https://github.com/host39/morpheus/blob/main/docs/server.md). Recording, estimates and alarms work without one.
+- [End-to-end encryption](https://github.com/host39/morpheus/blob/main/docs/server.md#end-to-end-encryption) lets only your own devices read the copy.
+
+## Limits
+
+- The results are [estimates](https://github.com/host39/morpheus/blob/main/docs/sleep-rules.md) from a phone, not a medical measurement.
+- With encryption on, [an assistant gets no answers](https://github.com/host39/morpheus/blob/main/docs/adr/002-server.md) from the server.
+- It is in development and [has no release yet](https://github.com/host39/morpheus/blob/main/README.md).
+- The license allows [noncommercial use only](https://github.com/host39/morpheus/blob/main/LICENSE).
+
+## Performance
+
+The server is slower than the others under load because it [does not store estimates](https://github.com/host39/morpheus/blob/main/docs/adr/002-server.md). It calculates them again for every request.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />
