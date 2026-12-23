@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-23",
+  "machine": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 4,
+    "memoryGb": 16
+  },
+  "load": {
+    "seconds": 30,
+    "connections": 32
+  },
+  "postgresIdleMb": 34.7,
+  "apps": {
+    "arke": {
+      "commit": "89407ea",
+      "server": {
+        "idleMb": 3.1,
+        "peakMb": 523.2,
+        "afterMb": 10.7,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 75,
+        "startMs": 74,
+        "programMb": 6.7,
+        "databaseMb": null,
+        "data": "No database",
+        "requests": "Password encryption of messages",
+        "requestsPerSecond": 3,
+        "medianMs": 9014.3,
+        "slowestPercentMs": 9805.0,
+        "heavyCpuPercent": 195,
+        "cpuMsPerRequest": 588.92
+      },
+      "desktop": {
+        "memoryMb": 359.2,
+        "ownProcessMb": 94.1,
+        "cpuPercent": 0.1,
+        "windowMs": 270.0,
+        "packageMb": 5.9,
+        "installedMb": 12.3
+      }
+    },
+    "chisel": {
+      "commit": "87cd848",
+      "server": {
+        "idleMb": 12.8,
+        "peakMb": 36.5,
+        "afterMb": 31.0,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 149,
+        "startMs": 89,
+        "programMb": 30.5,
+        "databaseMb": [
+          9.2,
+          43.7
+        ],
+        "data": "3 sample homes, 50 projects",
+        "requests": "Project list, a home with a picture, new projects",
+        "requestsPerSecond": 540,
+        "medianMs": 57.0,
+        "slowestPercentMs": 109.4,
+        "heavyCpuPercent": 82,
+        "cpuMsPerRequest": 1.53
+      }
+    },
+    "copilot": {
+      "commit": "51f1582",
+      "server": {
+        "idleMb": 30.5,
+        "peakMb": 33.6,
+        "afterMb": 33.6,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 132,
+        "startMs": 107,
+        "programMb": 33.1,
+        "databaseMb": [
+          11.1,
+          11.8
+        ],
+        "data": "200 chats, 50 projects",
+        "requests": "Chat and project lists, new chats",
+        "requestsPerSecond": 716,
+        "medianMs": 36.8,
+        "slowestPercentMs": 112.3,
+        "heavyCpuPercent": 33,
+        "cpuMsPerRequest": 0.48
+      },
+      "desktop": {
+        "memoryMb": 328.7,
+        "ownProcessMb": 101.1,
+        "cpuPercent": 0.0,
+        "windowMs": 200.0,
+        "packageMb": 12.1,
+        "installedMb": 26.4
+      }
+    },
+    "fairshare": {
+      "commit": "44220b2",
+      "server": {
+        "idleMb": 22.2,
+        "peakMb": 27.4,
+        "afterMb": 25.6,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 266,
+        "startMs": 145,
+        "programMb": 37.6,
+        "databaseMb": [
+          10.2,
+          12.0
+        ],
+        "data": "1,000 expenses",
+        "requests": "Expenses, balances, activity (no writes)",
+        "requestsPerSecond": 585,
+        "medianMs": 54.2,
+        "slowestPercentMs": 71.1,
+        "heavyCpuPercent": 88,
+        "cpuMsPerRequest": 1.55
+      },
+      "helpers": [
+        {
+          "name": "fairshare-mcp",
+          "kind": "MCP server",
+          "memoryMb": 5.7,
+          "ownDataMb": 0.7,
+          "cpuPercent": 0.0,
+          "threads": 6,
+          "programMb": 10.0
+        }
+      ]
+    },
+    "fileso": {
+      "commit": "bee584b",
+      "server": {
+        "idleMb": 13.0,
+        "peakMb": 27.0,
+        "afterMb": 16.1,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 186,
+        "startMs": 103,
+        "programMb": 19.8,
+        "databaseMb": [
+          8.9,
+          9.4
+        ],
+        "data": "A share with 1,000 files",
+        "requests": "Folder, search, a 5 MB download",
+        "requestsPerSecond": 168,
+        "medianMs": 106.7,
+        "slowestPercentMs": 922.4,
+        "heavyCpuPercent": 179,
+        "cpuMsPerRequest": 10.72
+      }
+    },
+    "habits": {
+      "commit": "12edb95",
+      "server": {
+        "idleMb": 15.8,
+        "peakMb": 27.6,
+        "afterMb": 26.2,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 155,
+        "startMs": 89,
+        "programMb": 16.6,
+        "databaseMb": [
+          9.0,
+          10.2
+        ],
+        "data": "20 habits, 1,680 days ticked",
+        "requests": "Habits, full sync, summary, ticks",
+        "requestsPerSecond": 298,
+        "medianMs": 105.8,
+        "slowestPercentMs": 147.4,
+        "heavyCpuPercent": 49,
+        "cpuMsPerRequest": 1.69
+      },
+      "desktop": {
+        "memoryMb": 324.2,
+        "ownProcessMb": 88.6,
+        "cpuPercent": 0.1,
+        "windowMs": 260.0,
+        "packageMb": 3.0,
+        "installedMb": 6.3
+      }
+    },
+    "headquarter": {
+      "commit": "d389edb",
+      "server": {
+        "idleMb": 20.6,
+        "peakMb": 23.4,
+        "afterMb": 22.5,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 200,
+        "startMs": 96,
+        "programMb": 26.6,
+        "databaseMb": [
+          9.7,
+          33.7
+        ],
+        "data": "20 devices, a week of values",
+        "requests": "Device list and history",
+        "requestsPerSecond": 930,
+        "medianMs": 35.7,
+        "slowestPercentMs": 50.6,
+        "heavyCpuPercent": 80,
+        "cpuMsPerRequest": 0.89
+      },
+      "helpers": [
+        {
+          "name": "headquarter-mcp",
+          "kind": "MCP server",
+          "memoryMb": 3.2,
+          "ownDataMb": 0.4,
+          "cpuPercent": 0.0,
+          "threads": 1,
+          "programMb": 7.6
+        },
+        {
+          "name": "headquarter-agent",
+          "kind": "Agent",
+          "memoryMb": 2.8,
+          "ownDataMb": 0.4,
+          "cpuPercent": 0.02,
+          "threads": 1,
+          "programMb": 3.0
+        }
+      ]
+    },
+    "homebeats": {
+      "commit": "f710061",
+      "server": {
+        "idleMb": 17.4,
+        "peakMb": 20.9,
+        "afterMb": 19.2,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 217,
+        "startMs": 92,
+        "programMb": 30.5,
+        "databaseMb": [
+          10.0,
+          10.4
+        ],
+        "data": "300 songs",
+        "requests": "Albums, search, streams, playlists",
+        "requestsPerSecond": 596,
+        "medianMs": 44.5,
+        "slowestPercentMs": 95.3,
+        "heavyCpuPercent": 73,
+        "cpuMsPerRequest": 1.23
+      },
+      "desktop": {
+        "memoryMb": 332.7,
+        "ownProcessMb": 92.3,
+        "cpuPercent": 0.2,
+        "windowMs": 180.0,
+        "packageMb": 6.1,
+        "installedMb": 11.4
+      }
+    },
+    "indifit": {
+      "commit": "cf52783",
+      "server": {
+        "idleMb": 13.0,
+        "peakMb": 15.4,
+        "afterMb": 14.3,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 157,
+        "startMs": 82,
+        "programMb": 23.1,
+        "databaseMb": [
+          9.6,
+          11.7
+        ],
+        "data": "500 products",
+        "requests": "Products, search, a product (no writes)",
+        "requestsPerSecond": 290,
+        "medianMs": 115.3,
+        "slowestPercentMs": 162.8,
+        "heavyCpuPercent": 21,
+        "cpuMsPerRequest": 0.73
+      }
+    },
+    "inkspace": {
+      "commit": "210df50",
+      "server": {
+        "idleMb": 14.5,
+        "peakMb": 24.1,
+        "afterMb": 18.0,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 178,
+        "startMs": 102,
+        "programMb": 24.5,
+        "databaseMb": [
+          9.3,
+          9.8
+        ],
+        "data": "A folder with 500 documents",
+        "requests": "Folder, search, downloads",
+        "requestsPerSecond": 357,
+        "medianMs": 86.2,
+        "slowestPercentMs": 181.7,
+        "heavyCpuPercent": 180,
+        "cpuMsPerRequest": 5.22
+      },
+      "desktop": {
+        "memoryMb": 305.7,
+        "ownProcessMb": 88.2,
+        "cpuPercent": 0.0,
+        "windowMs": 200.0,
+        "packageMb": 3.1,
+        "installedMb": 7.0
+      }
+    },
+    "milestones": {
+      "commit": "c804712",
+      "server": {
+        "idleMb": 24.8,
+        "peakMb": 28.7,
+        "afterMb": 27.7,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 286,
+        "startMs": 118,
+        "programMb": 41.7,
+        "databaseMb": [
+          11.6,
+          13.7
+        ],
+        "data": "A project with 500 tasks",
+        "requests": "The task list, new goals",
+        "requestsPerSecond": 444,
+        "medianMs": 73.6,
+        "slowestPercentMs": 92.7,
+        "heavyCpuPercent": 44,
+        "cpuMsPerRequest": 1.01
+      },
+      "desktop": {
+        "memoryMb": 353.1,
+        "ownProcessMb": 88.5,
+        "cpuPercent": 0.1,
+        "windowMs": 200.0,
+        "packageMb": 5.8,
+        "installedMb": 9.0
+      }
+    },
+    "morpheus": {
+      "commit": "7a7727b",
+      "server": {
+        "idleMb": 13.9,
+        "peakMb": 41.5,
+        "afterMb": 18.1,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 160,
+        "startMs": 93,
+        "programMb": 23.7,
+        "databaseMb": [
+          8.9,
+          10.4
+        ],
+        "data": "365 nights with readings",
+        "requests": "A month of nights, trends, new nights",
+        "requestsPerSecond": 23,
+        "medianMs": 1292.9,
+        "slowestPercentMs": 2063.1,
+        "heavyCpuPercent": 129,
+        "cpuMsPerRequest": 56.73
+      }
+    },
+    "neighborhood": {
+      "commit": "775089e",
+      "server": {
+        "idleMb": 15.3,
+        "peakMb": 17.7,
+        "afterMb": 16.3,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 190,
+        "startMs": 94,
+        "programMb": 24.8,
+        "databaseMb": [
+          10.4,
+          10.8
+        ],
+        "data": "200 posts",
+        "requests": "Posts, directory, new posts",
+        "requestsPerSecond": 1140,
+        "medianMs": 25.4,
+        "slowestPercentMs": 56.8,
+        "heavyCpuPercent": 55,
+        "cpuMsPerRequest": 0.5
+      }
+    },
+    "networthdb": {
+      "commit": "b3534a4",
+      "server": {
+        "idleMb": 18.7,
+        "peakMb": 22.1,
+        "afterMb": 20.8,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 203,
+        "startMs": 107,
+        "programMb": 34.5,
+        "databaseMb": [
+          9.7,
+          11.1
+        ],
+        "data": "2,000 transactions",
+        "requests": "Transactions, dashboard, new entries",
+        "requestsPerSecond": 357,
+        "medianMs": 87.9,
+        "slowestPercentMs": 132.9,
+        "heavyCpuPercent": 51,
+        "cpuMsPerRequest": 1.47
+      },
+      "desktop": {
+        "memoryMb": 323.9,
+        "ownProcessMb": 96.5,
+        "cpuPercent": 1.3,
+        "windowMs": 200.0,
+        "packageMb": 14.6,
+        "installedMb": 32.1
+      },
+      "helpers": [
+        {
+          "name": "networthdb-mcp",
+          "kind": "MCP server",
+          "memoryMb": 3.3,
+          "ownDataMb": 0.6,
+          "cpuPercent": 0.0,
+          "threads": 2,
+          "programMb": 6.2
+        }
+      ]
+    },
+    "palladium": {
+      "desktop": {
+        "memoryMb": 327.3,
+        "ownProcessMb": 90.6,
+        "cpuPercent": 0.1,
+        "windowMs": 260.0,
+        "packageMb": 7.1,
+        "installedMb": 28.0
+      }
+    },
+    "proton-pack": {
+      "commit": "b68cb75",
+      "server": {
+        "idleMb": 6.2,
+        "peakMb": 6.9,
+        "afterMb": 6.5,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 144,
+        "startMs": 77,
+        "programMb": 12.8,
+        "databaseMb": null,
+        "data": "No Proton account",
+        "requests": "Status only",
+        "requestsPerSecond": 21986,
+        "medianMs": 1.4,
+        "slowestPercentMs": 3.1,
+        "heavyCpuPercent": 161,
+        "cpuMsPerRequest": 0.07
+      }
+    },
+    "rolodex": {
+      "commit": "ca1b7cd",
+      "server": {
+        "idleMb": 11.5,
+        "peakMb": 17.2,
+        "afterMb": 13.3,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 185,
+        "startMs": 92,
+        "programMb": 19.8,
+        "databaseMb": [
+          9.2,
+          10.9
+        ],
+        "data": "1,000 encrypted contacts",
+        "requests": "Full download, new contacts",
+        "requestsPerSecond": 249,
+        "medianMs": 127.6,
+        "slowestPercentMs": 153.9,
+        "heavyCpuPercent": 77,
+        "cpuMsPerRequest": 3.21
+      },
+      "desktop": {
+        "memoryMb": 318.0,
+        "ownProcessMb": 93.8,
+        "cpuPercent": 0.0,
+        "windowMs": 160.0,
+        "packageMb": 4.8,
+        "installedMb": 10.6
+      }
+    },
+    "scambuster": {
+      "commit": "4346fe0",
+      "server": {
+        "idleMb": 3.8,
+        "peakMb": 60.6,
+        "afterMb": 7.4,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 75,
+        "startMs": 78,
+        "programMb": 6.5,
+        "databaseMb": null,
+        "data": "No database",
+        "requests": "Guidance, new reports with a phone screenshot",
+        "requestsPerSecond": 112,
+        "medianMs": 331.4,
+        "slowestPercentMs": 1616.5,
+        "heavyCpuPercent": 190,
+        "cpuMsPerRequest": 17.46
+      }
+    },
+    "sshable": {
+      "desktop": {
+        "memoryMb": 347.5,
+        "ownProcessMb": 82.8,
+        "cpuPercent": 0.7,
+        "windowMs": 410.0,
+        "packageMb": 3.7,
+        "installedMb": 8.5
+      }
+    },
+    "taskies": {
+      "commit": "7dc529b",
+      "server": {
+        "idleMb": 14.5,
+        "peakMb": 24.8,
+        "afterMb": 17.7,
+        "idleCpuPercent": 0.0,
+        "firstStartMs": 200,
+        "startMs": 96,
+        "programMb": 28.1,
+        "databaseMb": [
+          9.4,
+          11.4
+        ],
+        "data": "2,000 tasks",
+        "requests": "Full and small syncs, new tasks",
+        "requestsPerSecond": 123,
+        "medianMs": 261.7,
+        "slowestPercentMs": 342.0,
+        "heavyCpuPercent": 94,
+        "cpuMsPerRequest": 7.91
+      },
+      "desktop": {
+        "memoryMb": 361.7,
+        "ownProcessMb": 102.3,
+        "cpuPercent": 0.3,
+        "windowMs": 280.0,
+        "packageMb": 9.2,
+        "installedMb": 16.2
+      },
+      "helpers": [
+        {
+          "name": "taskies-mcp",
+          "kind": "MCP server",
+          "memoryMb": 4.2,
+          "ownDataMb": 0.5,
+          "cpuPercent": 0.0,
+          "threads": 1,
+          "programMb": 14.3
+        }
+      ]
+    },
+    "ztnet": {
+      "desktop": {
+        "memoryMb": 311.8,
+        "ownProcessMb": 97.5,
+        "cpuPercent": 0.1,
+        "windowMs": 300.0,
+        "packageMb": 5.0,
+        "installedMb": 12.9
+      }
+    }
+  }
+}

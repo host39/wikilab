@@ -1,0 +1,40 @@
+---
+title: Chisel
+description: "See how your home could look before you spend money on it."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/chisel
+  runsWith: ["PostgreSQL"]
+  baseline: chisel
+  notMeasured:
+    - "Reading a plan and chat, which need an AI provider."
+    - "The Android app. It needs a phone or an emulator."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Chisel turns a floor plan into a home in 3D. You compare colors, finishes and furniture side by side, and can ask an AI assistant for changes.
+
+## Strengths
+
+- An [example home](https://github.com/host39/chisel/blob/main/README.md#try-an-example) lets you try it without setting up AI.
+- Every change shows in the home [before you save it](https://github.com/host39/chisel/blob/main/README.md#status) as an option.
+
+## Limits
+
+- The picture is an approximation. [Check dimensions and fit separately](https://github.com/host39/chisel/blob/main/README.md#status).
+- It handles [one level of rectangular rooms](https://github.com/host39/chisel/blob/main/docs/product/plan-import.md#vector-drawings). Homes with stairs are [deferred](https://github.com/host39/chisel/blob/main/docs/product/coverage.md#deferred-or-out-of-scope).
+- Reading a scanned plan and chat need [an AI provider](https://github.com/host39/chisel/blob/main/docs/env.md#ai-connections).
+- The license allows [noncommercial use only](https://github.com/host39/chisel/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

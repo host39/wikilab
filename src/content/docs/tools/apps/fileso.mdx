@@ -1,0 +1,42 @@
+---
+title: Fileso
+description: "Reach the folders of your home server from your other devices."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/fileso
+  runsWith: ["PostgreSQL"]
+  baseline: fileso
+  notMeasured:
+    - "The program that offers folders of a Linux computer."
+    - "The Android app. It needs a phone or an emulator."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Fileso opens chosen folders of a server to a browser and an Android app. Large transfers continue where they stopped.
+
+## Strengths
+
+- Only [the folders in one file](https://github.com/host39/fileso/blob/main/docs/shares.md) can be reached, and each is read-only unless you say otherwise.
+- The [Android app](https://github.com/host39/fileso/blob/main/apps/apk/README.md) is also a file explorer that needs no account and no server.
+
+## Limits
+
+- There is [no public sharing](https://github.com/host39/fileso/blob/main/docs/product/coverage.md) by link.
+- Nextcloud, OneDrive and Google Drive are [deferred](https://github.com/host39/fileso/blob/main/docs/product/coverage.md).
+- The server has to [restart](https://github.com/host39/fileso/blob/main/docs/shares.md) after you change the list of folders.
+- The license allows [noncommercial use only](https://github.com/host39/fileso/blob/main/LICENSE).
+
+## Performance
+
+One in three of the reading requests downloads 5 MB, which explains the slowest answers.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

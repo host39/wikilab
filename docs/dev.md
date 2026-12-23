@@ -15,6 +15,7 @@ Needs Node 22 and pnpm (`corepack enable`).
 | `src/content/docs/` | The pages. The folder is the address |
 | `src/content.config.ts` | The fields a tool page has |
 | `src/components/` | The parts of a tool page that come from those fields |
+| `src/data/performance.json` | The performance baseline of the owner's own apps |
 | `src/styles/theme.css` | Brand colors, from `docs/brand/colors` |
 | `astro.config.mjs` | Navigation and site settings |
 | `scripts/` | Content rules and the link check |
@@ -46,6 +47,23 @@ tool:
       value: 210 MB
       method: https://example.com/how-it-was-measured
 ```
+
+## Add One of the Owner's Own Apps
+
+The repository must be public. Put the page in `src/content/docs/tools/apps/`
+and leave `infraflow` out. When the app is part of the performance baseline, add
+its numbers to `src/data/performance.json` and name it on the page. The tables
+on the page and on `about/performance-baseline` come from that file.
+
+```yaml
+tool:
+  baseline: taskies
+  notMeasured: [The Android app. It needs a phone or an emulator.]
+```
+
+After a new run, replace the whole file, so that all numbers come from one
+machine. Then check the totals and the machine named on
+`about/performance-baseline`.
 
 ## Add a Verdict
 

@@ -1,0 +1,36 @@
+---
+title: Scambuster
+description: "Shows people in India where to report a fake bank page."
+tool:
+  license: "MIT"
+  source: https://github.com/atb00ker/scambuster
+  baseline: scambuster
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Scambuster has one form for a link to a fake bank page. It then shows what to do next and every official place to report the link.
+
+## Strengths
+
+- It [never opens the reported address](https://github.com/atb00ker/scambuster/blob/main/README.md), and needs no account.
+- Private details such as card numbers are [removed before a report is stored](https://github.com/atb00ker/scambuster/blob/main/README.md), and reports are deleted after 90 days.
+
+## Limits
+
+- It does not report anything to a bank or the police. [You do that yourself](https://github.com/atb00ker/scambuster/blob/main/README.md) with the links it shows.
+- It is [in English only](https://github.com/atb00ker/scambuster/blob/main/docs/product/coverage.md#gaps), and lists only banks whose contact was checked.
+
+## Performance
+
+One request in five sends a report with a phone screenshot, and the server [rebuilds every picture](https://github.com/atb00ker/scambuster/blob/main/docs/server-data.md). That explains the higher memory.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

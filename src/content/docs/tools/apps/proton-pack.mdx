@@ -1,0 +1,39 @@
+---
+title: Proton Pack
+description: "ProtonVPN for containers and small routers."
+tool:
+  license: "MIT"
+  source: https://github.com/atb00ker/proton-pack
+  baseline: proton-pack
+  notMeasured:
+    - "Speed and memory with a tunnel, which needs a Proton account."
+    - "The router package. It needs a real router."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Proton Pack brings ProtonVPN to places where the official app does not fit. One container holds the account, runs a tunnel for other containers and gives routers their connection details.
+
+## Strengths
+
+- A router [never holds your Proton password](https://github.com/atb00ker/proton-pack/blob/main/docs/product/coverage.md), only its own key and a token.
+- The router [keeps its connection](https://github.com/atb00ker/proton-pack/blob/main/docs/product/coverage.md) while the container is down.
+
+## Limits
+
+- It needs a Proton account, and a computer with an x86-64 processor that [is always on](https://github.com/atb00ker/proton-pack/blob/main/README.md).
+- Traffic through the tunnel is [not proven on a real router yet](https://github.com/atb00ker/proton-pack/blob/main/docs/product/coverage.md).
+
+## Performance
+
+The test only asked the container for its status, without an account. The high number of requests says nothing about the speed of the VPN.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

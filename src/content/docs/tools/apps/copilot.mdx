@@ -1,0 +1,44 @@
+---
+title: Copilot
+description: "One chat app for the AI models you pay for or run yourself."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/copilot
+  runsWith: ["PostgreSQL"]
+  baseline: copilot
+  notMeasured:
+    - "An answer from a model. The numbers cover lists and chats only."
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Copilot is a chat app on your own server for models from OpenAI, Anthropic, Google, Ollama and compatible services. It keeps chats, projects and files in your own database.
+
+## Strengths
+
+- The server [only forwards requests](https://github.com/host39/copilot/blob/main/README.md) to the model. It needs no graphics card.
+- Keys for the AI services are set in [one file](https://github.com/host39/copilot/blob/main/docs/PROVIDERS.md) by the person who runs the server, and never reach the app.
+- Tools can be set to [Off, Ask or Auto](https://github.com/host39/copilot/blob/main/README.md#features), one by one.
+
+## Limits
+
+- It brings no model of its own. You need [a provider or your own model server](https://github.com/host39/copilot/blob/main/docs/PROVIDERS.md).
+- What you write goes to the model provider you choose.
+- Voice works only with [models that take audio](https://github.com/host39/copilot/blob/main/README.md#features).
+- The license allows [noncommercial use only](https://github.com/host39/copilot/blob/main/LICENSE).
+
+## Performance
+
+The project's [own description](https://github.com/host39/copilot/blob/main/README.md) names about 20 MB for an idle server. This test found more.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

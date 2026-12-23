@@ -1,0 +1,35 @@
+---
+title: Neighborhood
+description: "Bills, bookings, tickets and gate passes for a housing community."
+tool:
+  license: "AGPL-3.0"
+  source: https://github.com/host39/neighborhood
+  runsWith: ["PostgreSQL"]
+  baseline: neighborhood
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Neighborhood helps to run a residential community. It covers maintenance bills, shared spaces, a help desk, visitors at the gate, a neighbor directory and messages.
+
+## Strengths
+
+- Residents [choose who can contact them](https://github.com/host39/neighborhood/blob/main/README.md), and private messages are end-to-end encrypted.
+- Everything works [in the web app](https://github.com/host39/neighborhood/blob/main/README.md#status), on phones and computers.
+
+## Limits
+
+- Payments are [marked by hand](https://github.com/host39/neighborhood/blob/main/README.md), and accounting is [deferred](https://github.com/host39/neighborhood/blob/main/docs/product/coverage.md).
+- [Nothing is released yet](https://github.com/host39/neighborhood/blob/main/README.md#status), and the database may be reset between versions.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

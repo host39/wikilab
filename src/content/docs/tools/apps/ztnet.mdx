@@ -1,0 +1,40 @@
+---
+title: ZTNET
+description: "A private network for your devices, built on the Tailscale clients."
+tool:
+  license: "PolyForm Noncommercial 1.0.0, with Tailscale's parts under BSD 3-Clause"
+  source: https://github.com/host39/ztnet
+  baseline: ztnet
+  notMeasured:
+    - "Speed and memory with a real network, which needs a Tailscale or Headscale server."
+    - "The firewall program on Linux. The test machine lacked a system feature it needs."
+    - "The router package. It needs a real router."
+    - "The Android app. It needs a phone or an emulator."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+ZTNET connects phones, computers and routers in a private network. It is a thin layer over the official Tailscale clients, and works with hosted Tailscale or your own [Headscale](../../access/headscale/).
+
+## Strengths
+
+- It adds [a firewall for each app](https://github.com/host39/ztnet/blob/main/docs/firewall.md) on Linux and Android.
+- It can [pause on networks you trust](https://github.com/host39/ztnet/blob/main/docs/trusted-networks.md), such as your home.
+
+## Limits
+
+- It needs [a control server](https://github.com/host39/ztnet/blob/main/docs/access.md), either hosted Tailscale or your own Headscale.
+- Fixes from Tailscale arrive [after a sync](https://github.com/host39/ztnet/blob/main/README.md#current-upstream-version), not on the day Tailscale releases them.
+- Its own code is for [noncommercial use only](https://github.com/host39/ztnet/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

@@ -1,0 +1,40 @@
+---
+title: Arke
+description: "Protect messages, files and folders with a password or a key."
+tool:
+  license: "MIT"
+  source: https://github.com/atb00ker/arke
+  baseline: arke
+  notMeasured:
+    - "Locking large files with the apps or the command line tool."
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Arke locks a message, a file or a folder, and signs things so that others know they are from you. Everything happens on your device. There is also an optional web service.
+
+## Strengths
+
+- Protected files also open with [age and minisign](https://github.com/atb00ker/arke/blob/main/README.md#command-line), two established tools.
+- It [never changes, deletes or overwrites](https://github.com/atb00ker/arke/blob/main/README.md#command-line) the original.
+
+## Limits
+
+- If the password or key file is lost, [the content is lost](https://github.com/atb00ker/arke/blob/main/docs/how-it-works.md#when-the-password-or-key-file-is-lost).
+- The web service has [no sign-in and no HTTPS](https://github.com/atb00ker/arke/blob/main/docs/service.md) of its own, and content sent to it leaves your device.
+
+## Performance
+
+The server in the table is the optional web service. Turning a password into a key is slow and uses much memory on purpose, because that makes guessing expensive. The service [needs up to 512 MiB](https://github.com/atb00ker/arke/blob/main/docs/service.md) for two requests at a time.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

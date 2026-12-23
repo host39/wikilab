@@ -1,0 +1,39 @@
+---
+title: Inkspace
+description: "Find, open and edit office documents on your own server."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/inkspace
+  runsWith: ["PostgreSQL"]
+  baseline: inkspace
+  notMeasured:
+    - "The document server, which is a separate program with its own needs."
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Inkspace lists documents, spreadsheets and presentations from your server, Nextcloud and OxiCloud in one place. It opens them in an editor in the browser and saves back to the same file.
+
+## Strengths
+
+- A save [never overwrites work you have not seen](https://github.com/host39/inkspace/blob/main/README.md). You decide about conflicts.
+- It works with [any editor that speaks WOPI](https://github.com/host39/inkspace/blob/main/README.md), a common way to connect document editors.
+
+## Limits
+
+- Editing needs [a separate document server](https://github.com/host39/inkspace/blob/main/docs/deployment-container.md#document-server), such as Euro-Office.
+- The license allows [noncommercial use only](https://github.com/host39/inkspace/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

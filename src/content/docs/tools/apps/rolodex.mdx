@@ -1,0 +1,39 @@
+---
+title: Rolodex
+description: "Contacts that not even your own server can read."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/rolodex
+  runsWith: ["PostgreSQL"]
+  baseline: rolodex
+  notMeasured:
+    - "The Android app. It needs a phone or an emulator."
+    - "The Linux app beyond its first screen."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Rolodex remembers people, with their numbers, work, dates, interests, notes, photos and how they know each other. Everyone in the household has an account of their own.
+
+## Strengths
+
+- Contacts, photos and files are [encrypted on the device](https://github.com/host39/rolodex/blob/main/docs/sync.md#who-can-read-what), for every account.
+- The [Android](https://github.com/host39/rolodex/blob/main/apps/apk/README.md) and [Linux](https://github.com/host39/rolodex/blob/main/apps/dap/README.md) apps work without a connection.
+
+## Limits
+
+- The server can still [count records and see when they change](https://github.com/host39/rolodex/blob/main/docs/sync.md#who-can-read-what).
+- An assistant you connect [sees the contacts and fields you choose](https://github.com/host39/rolodex/blob/main/docs/sync.md#who-can-read-what), and so does the company behind it.
+- The license allows [noncommercial use only](https://github.com/host39/rolodex/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

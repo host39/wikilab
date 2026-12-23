@@ -76,3 +76,11 @@ h4 {
   color: var(--sl-color-gray-3);
   font-style: italic;
 }
+
+.baseline {
+  font-size: var(--sl-text-xs);
+}
+
+.baseline :is(th, td) {
+  padding-inline: 0.35rem;
+}

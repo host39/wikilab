@@ -22,7 +22,7 @@ A community-maintained getting-started guide to homelabs, and the documentation 
 ## What Is in It
 
 - **Start Here** explains who a homelab helps, who may not need one, and how to begin without buying anything.
-- **Tools** has a page for each tool set up in [infraflow](https://github.com/host39/infraflow), with its strengths, its limits and the sources. Measurements and the owner's verdict are added as they are made, and a page says so while they are missing.
+- **Tools** has a page for each tool set up in [infraflow](https://github.com/host39/infraflow), with its strengths, its limits and the sources. It also covers the owner's own apps, with a [performance baseline](https://host39.github.io/wikilab/about/performance-baseline/) that compares them. Measurements and the owner's verdict are added as they are made, and a page says so while they are missing.
 
 ## Ask for a Page or a Correction
 

@@ -1,0 +1,37 @@
+---
+title: Palladium
+description: "Decide what each app on a Linux desktop may touch."
+tool:
+  license: "MIT"
+  source: https://github.com/atb00ker/palladium
+  baseline: palladium
+  notMeasured:
+    - "The Linux app beyond its first screen, such as applying rules."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Palladium writes the rules for AppArmor, the part of Linux that limits what a program can do. You choose which files an app may open and whether it may use the internet, and it explains every permission.
+
+## Strengths
+
+- A [practice mode](https://github.com/atb00ker/palladium/blob/main/README.md#try-it-safely) lets you try it without changing the computer.
+- [Watch Only](https://github.com/atb00ker/palladium/blob/main/README.md#when-an-app-does-not-work) shows what a rule would block before it blocks anything.
+
+## Limits
+
+- It works only where [AppArmor](https://github.com/atb00ker/palladium/blob/main/README.md#install) is available.
+- An app you install later has [no rules until you add it](https://github.com/atb00ker/palladium/blob/main/README.md#your-apps-and-system-apps).
+- There is [no published release yet](https://github.com/atb00ker/palladium/blob/main/README.md#install).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

@@ -1,0 +1,40 @@
+---
+title: Homebeats
+description: "Stream your own music from your server."
+tool:
+  license: "PolyForm Noncommercial 1.0.0"
+  source: https://github.com/host39/homebeats
+  runsWith: ["PostgreSQL"]
+  baseline: homebeats
+  notMeasured:
+    - "Playing music for a long time in the Linux app."
+    - "The Windows and macOS apps."
+    - "The Android app. It needs a phone or an emulator."
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Homebeats plays the music files you own in a browser and in its apps, with playlists, artwork, lyrics and tag editing.
+
+## Strengths
+
+- Other music players can connect too, through the [Subsonic interface](https://github.com/host39/homebeats/blob/main/README.md).
+- Playlists sync between devices, and music can be [kept offline](https://github.com/host39/homebeats/blob/main/docs/product/coverage.md) in its original format.
+
+## Limits
+
+- It is [still in development](https://github.com/host39/homebeats/blob/main/README.md).
+- It has [no music catalog](https://github.com/host39/homebeats/blob/main/docs/product/coverage.md). You bring the files.
+- The license allows [noncommercial use only](https://github.com/host39/homebeats/blob/main/LICENSE).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

@@ -2,18 +2,22 @@
 import { currentTool } from "@/components/current-tool";
 
 const tool = currentTool(Astro.locals);
-const setup = `https://github.com/host39/infraflow/tree/main/${tool.infraflow}`;
+const setup = tool.infraflow && `https://github.com/host39/infraflow/tree/main/${tool.infraflow}`;
 ---
 
 <dl class="tool-facts not-content">
   <div><dt>License</dt><dd>{tool.license}</dd></div>
   <div>
     <dt>Links</dt>
-    <dd><a href={tool.website}>Website</a>, <a href={tool.source}>source code</a></dd>
+    <dd>{tool.website && <><a href={tool.website}>Website</a>, </>}<a href={tool.source}>{tool.website ? "source code" : "Source code"}</a></dd>
   </div>
-  <div>
-    <dt>Example setup</dt>
-    <dd><a href={setup}>In infraflow</a>{tool.offByDefault && ", off by default"}</dd>
-  </div>
+  {
+    setup && (
+      <div>
+        <dt>Example setup</dt>
+        <dd><a href={setup}>In infraflow</a>{tool.offByDefault && ", off by default"}</dd>
+      </div>
+    )
+  }
   {tool.runsWith.length > 0 && <div><dt>Runs with</dt><dd>{tool.runsWith.join(", ")}</dd></div>}
 </dl>
