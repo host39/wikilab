@@ -4,7 +4,9 @@ packages: []
 # compromised release is likely pulled before it reaches the lock file.
 minimumReleaseAge: 10080
 
-# Starlight 0.43 still brings @astrojs/markdown-satteri 0.4, which @astrojs/mdx 8.2 no longer accepts.
-# Remove once Starlight moves to 0.5.
 overrides:
+  # Fixes CVE-2026-145164 and CVE-2026-145165 until css-select asks for domutils 4.1 itself.
+  domutils: ^4.1.2
+  # Starlight 0.43 still brings @astrojs/markdown-satteri 0.4, which @astrojs/mdx 8.2 no longer accepts.
+  # Remove once Starlight moves to 0.5.
   "@astrojs/mdx": ~8.1.2
