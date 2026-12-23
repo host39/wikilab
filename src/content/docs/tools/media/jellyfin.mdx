@@ -1,0 +1,38 @@
+---
+title: Jellyfin
+description: "Films, series and home videos on every screen."
+tool:
+  license: "GPL-2.0"
+  website: https://jellyfin.org
+  source: https://github.com/jellyfin/jellyfin
+  infraflow: services/applications/jellyfin
+  runsWith: ["Gluetun (VPN)"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Jellyfin turns a folder of videos into a library you can watch in a browser, on a phone or on a television. When a device cannot play a file as it is, the server converts it while you watch.
+
+## Strengths
+
+- It can use a graphics chip to convert video, including [the one built into many Intel processors](https://jellyfin.org/docs/general/administration/hardware-selection).
+- It only needs to read your media, so [infraflow](https://github.com/host39/infraflow/blob/main/services/applications/jellyfin/service.yml) gives it no right to change the files.
+
+## Limits
+
+- Converting video is heavy work. Old low-power processors are [outside the recommended hardware](https://jellyfin.org/docs/general/administration/hardware-selection).
+- Conversion needs disk space for temporary files. The makers recommend a 100 GB solid-state drive for the system, Jellyfin and that cache together.
+
+## Performance
+
+The makers recommend [8 GB of memory](https://jellyfin.org/docs/general/administration/hardware-selection) and say 4 GB may be enough on a Linux server without a desktop.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

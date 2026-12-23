@@ -1,0 +1,35 @@
+---
+title: Syncthing
+description: "The same folders on all your devices, without a cloud."
+tool:
+  license: "MPL-2.0"
+  website: https://syncthing.net
+  source: https://github.com/syncthing/syncthing
+  infraflow: services/applications/syncthing
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Syncthing keeps chosen folders the same on several devices. They talk directly to each other, and no server has to be in charge.
+
+## Strengths
+
+- It keeps working between your devices when the server is off, as long as two of them can reach each other.
+- No separate database and no accounts to manage. Devices know each other by an ID.
+
+## Limits
+
+- It is [not a backup](https://docs.syncthing.net/users/faq.html). Its makers say so, because a deleted or damaged file is deleted or damaged everywhere.
+- Every device has to be introduced to the others once.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

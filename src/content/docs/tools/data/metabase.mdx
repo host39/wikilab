@@ -1,0 +1,36 @@
+---
+title: Metabase
+description: "Questions and charts over your databases."
+tool:
+  license: "AGPL-3.0, with some parts under a commercial license"
+  website: https://www.metabase.com
+  source: https://github.com/metabase/metabase
+  infraflow: services/applications/metabase
+  runsWith: ["PostgreSQL"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Metabase connects to a database and lets you ask questions and build charts, with or without SQL.
+
+## Strengths
+
+- People who do not write SQL can still explore the data.
+- Works with databases you already have.
+
+## Limits
+
+- It runs on Java, which [takes a share of the whole machine's memory unless it is told not to](https://github.com/host39/infraflow/blob/main/services/applications/metabase/compose.yaml). infraflow limits it to 1 GB.
+- The built-in database is [not meant for lasting use](https://www.metabase.com/docs/latest/installation-and-operation/running-metabase-on-docker), so plan for PostgreSQL.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

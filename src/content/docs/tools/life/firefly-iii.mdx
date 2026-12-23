@@ -1,0 +1,36 @@
+---
+title: Firefly III
+description: "Where your money goes, with budgets, bills and reports."
+tool:
+  license: "AGPL-3.0"
+  website: https://www.firefly-iii.org
+  source: https://github.com/firefly-iii/firefly-iii
+  infraflow: services/applications/firefly
+  runsWith: ["PostgreSQL", "Data importer", "Daily job"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Firefly III is a personal finance manager. It records income and spending, compares them with budgets and shows reports.
+
+## Strengths
+
+- Supports [budgets, categories and tags](https://github.com/firefly-iii/firefly-iii).
+- Files from a bank can be read with the separate data importer.
+
+## Limits
+
+- The importer is a second website that has to be [connected with a token](https://github.com/host39/infraflow/blob/main/services/applications/firefly/service.yml).
+- Repeating transactions need [a small daily job](https://github.com/host39/infraflow/blob/main/services/applications/firefly/compose.yaml) next to the application.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

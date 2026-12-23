@@ -1,0 +1,35 @@
+---
+title: lego
+description: "Gets and renews certificates from Let's Encrypt."
+tool:
+  license: "MIT"
+  website: https://go-acme.github.io/lego/
+  source: https://github.com/go-acme/lego
+  infraflow: services/applications/lego
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+lego asks a certificate authority such as Let's Encrypt for certificates and renews them. It can prove that you own a domain by writing a temporary DNS record.
+
+## Strengths
+
+- With the DNS method the server does not have to be reachable from the internet.
+- One wildcard certificate covers every site, so [service names stay out of public certificate logs](https://github.com/host39/infraflow/blob/main/docs/ARCHITECTURE.md).
+
+## Limits
+
+- Your DNS provider needs an interface that lego supports. [Not every provider has one](https://github.com/host39/infraflow/blob/main/docs/DNS-PROVIDERS.md).
+- It needs a key that may change your DNS records, which you have to protect.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

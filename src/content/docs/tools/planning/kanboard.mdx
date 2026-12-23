@@ -1,0 +1,36 @@
+---
+title: Kanboard
+description: "Projects as boards, with cards that move from column to column."
+tool:
+  license: "MIT"
+  website: https://kanboard.org
+  source: https://github.com/kanboard/kanboard
+  infraflow: services/applications/kanboard
+  runsWith: ["PostgreSQL"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Kanboard shows a project as columns such as To Do and Done, with a card for each task.
+
+## Strengths
+
+- Small and focused on one method, the kanban board.
+- Releases still come out regularly with [fixes from the community](https://github.com/kanboard/kanboard).
+
+## Limits
+
+- It is [in maintenance mode](https://github.com/kanboard/kanboard). The author adds no large new features.
+- The first sign-in is the well-known pair admin and admin, and [cannot be set before the first start](https://github.com/host39/infraflow/blob/main/services/applications/kanboard/service.yml). Change it at once.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

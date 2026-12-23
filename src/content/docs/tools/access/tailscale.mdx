@@ -1,0 +1,35 @@
+---
+title: Tailscale
+description: "A private network between your own devices."
+tool:
+  license: "BSD-3-Clause for the client"
+  website: https://tailscale.com
+  source: https://github.com/tailscale/tailscale
+  infraflow: services/platform/tailscale
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Tailscale connects your devices in a private, encrypted network wherever they are, so you can reach the lab without opening it to the internet.
+
+## Strengths
+
+- Nothing has to be opened to the internet. In infraflow [every service listens only on this network](https://github.com/host39/infraflow/blob/main/docs/ARCHITECTURE.md), with Headscale as the one exception.
+- There is a [free plan for personal use](https://tailscale.com/pricing).
+
+## Limits
+
+- Every device needs the app and an account.
+- The service that introduces devices to each other is run by a company. [Headscale](../headscale/) replaces that part.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

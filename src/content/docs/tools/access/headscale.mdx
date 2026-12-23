@@ -1,0 +1,38 @@
+---
+title: Headscale
+description: "Your own coordination server for the Tailscale apps."
+tool:
+  license: "BSD-3-Clause"
+  website: https://headscale.net
+  source: https://github.com/juanfont/headscale
+  infraflow: services/applications/headscale
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Headscale does the job of Tailscale's own server. It keeps the list of your machines and introduces them to each other.
+
+## Strengths
+
+- You keep the list of machines yourself, and the official Tailscale apps still work.
+- Traffic [does not pass through it](https://github.com/host39/infraflow/blob/main/docs/HEADSCALE.md). When it is down, machines that are already connected keep talking.
+
+## Limits
+
+- It needs [a public server that is always on](https://github.com/host39/infraflow/blob/main/docs/HEADSCALE.md) and that you keep up to date.
+- It has no admin website of its own, so you manage it on the command line.
+- It is [not made by Tailscale](https://github.com/juanfont/headscale).
+
+## Performance
+
+infraflow's guide says [1 processor core and 1 GB of memory are enough](https://github.com/host39/infraflow/blob/main/docs/HEADSCALE.md). That is advice, not a measurement.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

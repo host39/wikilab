@@ -1,0 +1,35 @@
+---
+title: Ansible
+description: "Sets up machines from text files."
+tool:
+  license: "GPL-3.0"
+  website: https://www.ansible.com
+  source: https://github.com/ansible/ansible
+  infraflow: main.yml
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Ansible connects to your machines over SSH and brings them into the state that your files describe.
+
+## Strengths
+
+- The files are a record of how every machine is set up, so [it can be rebuilt from them](https://github.com/host39/infraflow/blob/main/README.md).
+- Nothing special has to run on the server, only SSH and Python.
+
+## Limits
+
+- It is a tool to learn before it saves time. For one machine with two applications it may be more than you need.
+- Changes made by hand on a server are not recorded, so the habit has to change too.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

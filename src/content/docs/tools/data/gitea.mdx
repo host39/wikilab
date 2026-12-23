@@ -1,0 +1,38 @@
+---
+title: Gitea
+description: "Git repositories with issues, pull requests and packages."
+tool:
+  license: "MIT"
+  website: https://about.gitea.com
+  source: https://github.com/go-gitea/gitea
+  infraflow: services/applications/gitea
+  runsWith: ["PostgreSQL"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Gitea is a place for Git repositories, with issues, pull requests and package storage, similar in use to GitHub.
+
+## Strengths
+
+- Modest needs for what it does.
+- The container image [runs without root rights](https://github.com/host39/infraflow/blob/main/services/applications/gitea/compose.yaml).
+
+## Limits
+
+- Git over SSH needs a port of its own, because [the server's own SSH already uses the usual one](https://github.com/host39/infraflow/blob/main/services/applications/gitea/service.yml).
+- The first account created becomes the administrator, so create yours before anyone else can reach it.
+
+## Performance
+
+For a small team the makers suggest [2 processor cores and 1 GB of memory](https://docs.gitea.com/).
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

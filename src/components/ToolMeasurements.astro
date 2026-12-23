@@ -1,0 +1,28 @@
+---
+import { currentTool, formatDate } from "@/components/current-tool";
+
+const { measurements } = currentTool(Astro.locals);
+---
+
+{
+  measurements.length === 0 ? (
+    <p class="unwritten">Not measured yet. Numbers appear here only after a test that anyone can repeat.</p>
+  ) : (
+    <table>
+      <thead>
+        <tr><th>What</th><th>Result</th><th>Version</th><th>Hardware</th><th>Test</th></tr>
+      </thead>
+      <tbody>
+        {measurements.map((m) => (
+          <tr>
+            <td>{m.what}</td>
+            <td>{m.value}</td>
+            <td>{m.version}</td>
+            <td>{m.hardware}</td>
+            <td><a href={m.method}>{formatDate(m.date)}</a></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
+}

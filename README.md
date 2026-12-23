@@ -6,20 +6,34 @@
 
 # wikilab
 
-[![Status](https://img.shields.io/badge/status-planning-8C9AA5)](https://github.com/host39/wikilab/issues)
+[![Checks](https://github.com/host39/wikilab/actions/workflows/checks.yml/badge.svg)](https://github.com/host39/wikilab/actions/workflows/checks.yml)
+[![Website](https://img.shields.io/badge/website-host39.github.io%2Fwikilab-3D6B55)](https://host39.github.io/wikilab/)
 [![Open issues](https://img.shields.io/github/issues/host39/wikilab?color=3D6B55)](https://github.com/host39/wikilab/issues)
+[![Astro](https://img.shields.io/badge/Astro-Starlight-BC52EE?logo=astro&logoColor=white)](https://starlight.astro.build/)
 
 </div>
 
-A community-maintained getting-started guide to homelabs. It helps a beginner decide whether a homelab is worth running, what they can do with hardware they already own, and which topics to learn next. It is planned as a front-end-only website that works on a phone or a desktop, with no account, backend or native app.
+A community-maintained getting-started guide to homelabs, and the documentation of the tools that run in one. It helps a beginner decide whether a homelab is worth running and what they can do with hardware they already own. It works on a phone or a desktop, with no account.
+
+**Read it at [host39.github.io/wikilab](https://host39.github.io/wikilab/).**
 
 ---
 
-## Planned Coverage
+## What Is in It
 
-- An introduction to who a homelab helps, who may not need one, and how to start without buying new hardware.
-- Guides on existing versus new hardware, software choices, RAM, GPU needs, power use and example costs.
-- A way for the community to suggest topics and corrections through issues, reviewed before they are published.
+- **Start Here** explains who a homelab helps, who may not need one, and how to begin without buying anything.
+- **Tools** has a page for each tool set up in [infraflow](https://github.com/host39/infraflow), with its strengths, its limits and the sources. Measurements and the owner's verdict are added as they are made, and a page says so while they are missing.
+
+## Ask for a Page or a Correction
+
+[Open an issue](https://github.com/host39/wikilab/issues/new/choose) and fill in the short form. It is reviewed before anything is published.
+
+## For Developers
+
+- See [docs/dev.md](docs/dev.md) to run the site and to add a tool, a measurement or a verdict.
+- See [docs/product](docs/product/) for the idea, the requirements and [what is covered](docs/product/coverage.md).
+- See [ADR 001](docs/adr/001-static-site-with-starlight.md) for why it is a static site.
+- See [CLAUDE.md](CLAUDE.md) for AI assistants.
 
 ## Brand
 

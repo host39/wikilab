@@ -1,0 +1,35 @@
+---
+title: EteSync
+description: "Calendars, contacts and tasks, end-to-end encrypted."
+tool:
+  license: "AGPL-3.0"
+  website: https://www.etesync.com
+  source: https://github.com/etesync/server
+  infraflow: services/applications/etesync
+  runsWith: ["PostgreSQL"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+EteSync keeps calendars, contacts and tasks in step between devices and encrypts them before they leave the device. Its server is called Etebase.
+
+## Strengths
+
+- The server stores only encrypted data, so whoever runs it cannot read your calendar.
+
+## Limits
+
+- It does not speak CalDAV by itself, so you need the EteSync apps or [its bridge](https://github.com/etesync/etesync-dav) on a computer.
+- People are added [by hand on an admin page](https://github.com/host39/infraflow/blob/main/services/applications/etesync/service.yml) before they can sign up.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

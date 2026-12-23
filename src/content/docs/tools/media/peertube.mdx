@@ -1,0 +1,38 @@
+---
+title: PeerTube
+description: "Your own video site, with channels, playlists and comments."
+tool:
+  license: "AGPL-3.0"
+  website: https://joinpeertube.org
+  source: https://github.com/Chocobozzz/PeerTube
+  infraflow: services/applications/peertube
+  runsWith: ["PostgreSQL", "Valkey"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+PeerTube is a video site you run yourself. People upload videos to channels, and sites can follow each other to share what they publish.
+
+## Strengths
+
+- Viewers can help deliver a popular video to each other, which [takes load off the server](https://joinpeertube.org/faq).
+- Converting uploads [can move to another machine](https://joinpeertube.org/faq).
+
+## Limits
+
+- Converting uploads is the heavy part, and several resolutions of each video take more disk space.
+- Sharing with other sites needs a public address. Inside a private network, as in [infraflow](https://github.com/host39/infraflow/blob/main/services/applications/peertube/service.yml), other PeerTube sites cannot reach it.
+
+## Performance
+
+The makers ask for [1 virtual core and 1.5 GB of memory](https://joinpeertube.org/faq) at least, and recommend 8 cores and 8 GB when the same machine converts videos.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

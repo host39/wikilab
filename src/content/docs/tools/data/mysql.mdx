@@ -1,0 +1,34 @@
+---
+title: MySQL
+description: "A database for things you add yourself."
+tool:
+  license: "GPL-2.0, or a commercial license"
+  website: https://www.mysql.com
+  source: https://github.com/mysql/mysql-server
+  infraflow: services/applications/mysql
+  offByDefault: true
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+MySQL is a relational database that many web applications use.
+
+## Strengths
+
+- A common choice for web applications that do not support PostgreSQL.
+
+## Limits
+
+- None of the applications in infraflow [needs it](https://github.com/host39/infraflow/blob/main/services/applications/mysql/service.yml), so switch it on only for something you add.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

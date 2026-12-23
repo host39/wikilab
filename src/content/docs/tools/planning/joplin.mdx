@@ -1,0 +1,36 @@
+---
+title: Joplin Server
+description: "Keeps the notes of the Joplin apps in step on every device."
+tool:
+  license: "Joplin Server Personal Use License"
+  website: https://joplinapp.org
+  source: https://github.com/laurent22/joplin
+  infraflow: services/applications/joplin
+  runsWith: ["PostgreSQL"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Joplin is a note-taking app for computers and phones. Joplin Server keeps the notes the same on all of them and lets people share notebooks.
+
+## Strengths
+
+- Notes stay usable without a connection, because each app keeps its own copy.
+- End-to-end encryption is available, and [you turn it on in the apps](https://github.com/host39/infraflow/blob/main/services/applications/joplin/service.yml).
+
+## Limits
+
+- The server's license [allows personal, non-commercial use only](https://github.com/laurent22/joplin/blob/dev/packages/server/LICENSE.md). The apps are under a different, open-source license.
+- Notes are written in the Joplin apps, which have to be installed on each device.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

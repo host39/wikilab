@@ -1,0 +1,78 @@
+/* wikilab colors on Starlight's variables. Values come from docs/brand/colors/wikilab-tokens.css. */
+:root {
+  --sl-font: "Inter Variable", system-ui, sans-serif;
+  --sl-font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --sl-content-width: 46rem;
+}
+
+:root,
+:root[data-theme="dark"] {
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #e8e4dc;
+  --sl-color-gray-2: #cdd3d6;
+  --sl-color-gray-3: #a9b4bd;
+  --sl-color-gray-4: #5b6670;
+  --sl-color-gray-5: #33414d;
+  --sl-color-gray-6: #23303a;
+  --sl-color-black: #1b242c;
+  --sl-color-accent-low: #24352d;
+  --sl-color-accent: #3d6b55;
+  --sl-color-accent-high: #a6d3ba;
+  --sl-color-text-accent: #8ec3a7;
+  --sl-color-bg-nav: #23303a;
+  --sl-color-bg-sidebar: #1b242c;
+}
+
+:root[data-theme="light"] {
+  --sl-color-white: #23303a;
+  --sl-color-gray-1: #23303a;
+  --sl-color-gray-2: #35434e;
+  --sl-color-gray-3: #5b6670;
+  --sl-color-gray-4: #8c9aa5;
+  --sl-color-gray-5: #dce3e8;
+  --sl-color-gray-6: #eef1f3;
+  --sl-color-gray-7: #f3f2ee;
+  --sl-color-black: #f7f5f0;
+  --sl-color-accent-low: #e7efe9;
+  --sl-color-accent: #3d6b55;
+  --sl-color-accent-high: #2f5644;
+  --sl-color-text-accent: #3d6b55;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #f7f5f0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Outfit Variable", var(--sl-font);
+  font-weight: 600;
+}
+
+.tool-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.75rem 1.5rem;
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.75rem;
+  font-size: var(--sl-text-sm);
+}
+
+.tool-facts dt {
+  color: var(--sl-color-gray-3);
+}
+
+.tool-facts dd {
+  margin: 0;
+}
+
+.tool-facts a {
+  color: var(--sl-color-text-accent);
+}
+
+.unwritten {
+  color: var(--sl-color-gray-3);
+  font-style: italic;
+}

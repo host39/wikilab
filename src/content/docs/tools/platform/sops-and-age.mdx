@@ -1,0 +1,35 @@
+---
+title: SOPS and age
+description: "Keep passwords and keys in an encrypted file."
+tool:
+  license: "MPL-2.0 for SOPS, BSD-3-Clause for age"
+  website: https://getsops.io
+  source: https://github.com/getsops/sops
+  infraflow: services/platform/secrets
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+SOPS encrypts the values in a text file and leaves the names readable. age is the small encryption tool that infraflow uses with it.
+
+## Strengths
+
+- You can see which secrets exist without opening them.
+- No server and no account, only a file and a key.
+
+## Limits
+
+- Losing the age key means [losing every secret in the file](https://github.com/host39/infraflow/blob/main/docs/SECRETS.md). Keep a copy somewhere else.
+- The key itself is a plain file on the computer that deploys, so protect that computer.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

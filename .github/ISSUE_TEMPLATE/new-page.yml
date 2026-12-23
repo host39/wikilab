@@ -1,0 +1,37 @@
+name: Ask for a new page
+description: A topic or a tool that is missing from wikilab.
+title: "New page: "
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out passwords, addresses and anything else that is private.
+  - type: input
+    id: topic
+    attributes:
+      label: What should the page be about?
+      placeholder: Choosing a disk for a first homelab
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is it for?
+      options:
+        - Somebody who has no homelab yet
+        - Somebody setting up a first homelab
+        - Somebody who already runs one
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: What should a reader know or be able to do afterwards?
+      description: Questions you had yourself are the best start.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links or your own experience
+      description: Documentation, tests or what worked for you. Say which is which.

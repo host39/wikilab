@@ -1,0 +1,41 @@
+name: Correct a page
+description: Something on a page is wrong, outdated or hard to understand.
+title: "Correction: "
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out passwords, addresses and anything else that is private.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      placeholder: https://host39.github.io/wikilab/tools/media/immich/
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: Copy the sentence if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: A link to documentation, or your own experience with the version you used.
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is affected?
+      options:
+        - Somebody who has no homelab yet
+        - Somebody setting up a first homelab
+        - Somebody who already runs one

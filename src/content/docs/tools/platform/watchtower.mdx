@@ -1,0 +1,37 @@
+---
+title: Watchtower
+description: "Updates containers by itself."
+tool:
+  license: "Apache-2.0"
+  website: https://github.com/nicholas-fedor/watchtower
+  source: https://github.com/nicholas-fedor/watchtower
+  infraflow: services/applications/watchtower
+  offByDefault: true
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Watchtower looks for newer versions of the containers you run and restarts them with the new version.
+
+## Strengths
+
+- Updates arrive without anyone doing anything.
+- The maintained version can [wait until a release is a week old](https://github.com/host39/infraflow/blob/main/services/applications/watchtower/compose.yaml).
+
+## Limits
+
+- The original project is [no longer maintained](https://github.com/containrrr/watchtower). infraflow uses a maintained copy by another author.
+- It holds the Docker socket, and [whoever holds that is root on the server](https://github.com/host39/infraflow/blob/main/services/applications/watchtower/compose.yaml).
+- It does nothing for images pinned to an exact version, which is how infraflow runs everything.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />
