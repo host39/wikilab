@@ -1,0 +1,35 @@
+---
+title: Radicale
+description: "Calendars, contacts and tasks for any CalDAV and CardDAV app."
+tool:
+  license: "GPL-3.0"
+  website: https://radicale.org
+  source: https://github.com/Kozea/Radicale
+  infraflow: services/applications/radicale
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Radicale is a small server for calendars, tasks and address books. You use it through the calendar and contacts apps you already have.
+
+## Strengths
+
+- Everything is stored as [plain files in simple folders](https://radicale.org/master.html), with no database.
+- It speaks open standards, so you can change apps without moving your data.
+
+## Limits
+
+- Its own web page is for creating and managing calendars. You need an app to see your appointments.
+- Data is not end-to-end encrypted. [EteSync](../etesync/) is.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

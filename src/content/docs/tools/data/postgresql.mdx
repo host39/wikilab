@@ -1,0 +1,35 @@
+---
+title: PostgreSQL
+description: "The database behind most of the applications here."
+tool:
+  license: "PostgreSQL License"
+  website: https://www.postgresql.org
+  source: https://github.com/postgres/postgres
+  infraflow: docs/ARCHITECTURE.md
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+PostgreSQL is a relational database. You rarely open it yourself, because the applications use it to store their data.
+
+## Strengths
+
+- Many self-hosted applications support it. [Nextcloud](https://docs.nextcloud.com/server/latest/admin_manual/installation/system_requirements.html) and [Paperless-ngx](https://docs.paperless-ngx.com/setup/) both recommend it.
+- In infraflow each application has [a database of its own](https://github.com/host39/infraflow/blob/main/docs/ARCHITECTURE.md), so one can be upgraded or restored without touching the others.
+
+## Limits
+
+- A new major version cannot simply open the old one's files. The data has to be [migrated](https://www.postgresql.org/docs/current/upgrading.html).
+- One database per application means many running copies, which costs memory.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

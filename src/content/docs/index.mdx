@@ -1,0 +1,40 @@
+---
+title: Homelabs, Explained
+description: Find out whether a homelab is worth it for you, start with a computer you already own, and read about the tools that run in one.
+template: splash
+hero:
+  tagline: Find out whether a homelab is worth it for you, start with a computer you already own, and read about the tools that run in one.
+  image:
+    alt: ""
+    dark: ../../../docs/brand/logo/svg/wikilab-icon-light.svg
+    light: ../../../docs/brand/logo/svg/wikilab-icon.svg
+  actions:
+    - text: Do You Need One?
+      link: start/introduction/
+      icon: right-arrow
+    - text: Browse the Tools
+      link: tools/
+      variant: minimal
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+<CardGrid>
+  <Card title="Start With What You Have" icon="laptop">
+    An old laptop or desktop is enough to learn with. [See what to check
+    first](start/hardware-you-own/) before you spend anything.
+  </Card>
+  <Card title="Tools, With Their Limits" icon="list-format">
+    Every tool page lists what it is good at and what to watch out for, [with
+    links to where each fact comes from](about/how-pages-are-written/).
+  </Card>
+  <Card title="A Working Example" icon="rocket">
+    The tools here are the ones set up in
+    [infraflow](https://github.com/host39/infraflow), a public example of a
+    whole homelab.
+  </Card>
+  <Card title="Something Missing or Wrong?" icon="pencil">
+    [Ask for a page or suggest a correction](about/contribute/). You need a free
+    GitHub account and nothing else.
+  </Card>
+</CardGrid>

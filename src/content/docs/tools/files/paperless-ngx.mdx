@@ -1,0 +1,37 @@
+---
+title: Paperless-ngx
+description: "Scans and documents, read with OCR, tagged and searchable."
+tool:
+  license: "GPL-3.0"
+  website: https://docs.paperless-ngx.com
+  source: https://github.com/paperless-ngx/paperless-ngx
+  infraflow: services/applications/paperless
+  runsWith: ["PostgreSQL", "Valkey", "Gotenberg", "Apache Tika"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Paperless-ngx takes in scanned letters, PDFs and other documents, reads the text in them and files them with tags so you can find them again.
+
+## Strengths
+
+- Drop a file into a folder and [it is imported by itself](https://github.com/host39/infraflow/blob/main/services/applications/paperless/service.yml).
+- Office files and emails can be read too, with the help of two extra services, Gotenberg and Tika.
+
+## Limits
+
+- With everything on it is [five containers](https://github.com/host39/infraflow/blob/main/services/applications/paperless/compose.yaml), which is a lot for one application.
+- Reading text from scans is slow on small machines. The makers say it [runs on a Raspberry Pi but some tasks can be slow](https://docs.paperless-ngx.com/setup/).
+- An imported file is removed from the import folder, so do not point it at your only copy.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

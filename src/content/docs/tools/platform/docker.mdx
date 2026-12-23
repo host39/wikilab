@@ -1,0 +1,35 @@
+---
+title: Docker
+description: "Runs each application in a container of its own."
+tool:
+  license: "Apache-2.0"
+  website: https://www.docker.com
+  source: https://github.com/moby/moby
+  infraflow: services/platform/docker
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Docker runs applications in containers, each with its own files and network. Docker Compose describes the containers of an application in one text file.
+
+## Strengths
+
+- Many self-hosted projects publish a container image, so different applications are installed in the same way.
+- Removing an application leaves the rest of the system as it was.
+
+## Limits
+
+- Docker [writes firewall rules of its own](https://github.com/host39/infraflow/blob/main/docs/MACHINE-SETUP.md), so a published port can be reachable although your firewall seems to block it.
+- Whoever controls Docker [controls the whole server](https://github.com/host39/infraflow/blob/main/services/applications/watchtower/compose.yaml).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

@@ -1,0 +1,35 @@
+---
+title: Homer
+description: "A start page with a link to every application."
+tool:
+  license: "Apache-2.0"
+  website: https://github.com/bastienwirtz/homer
+  source: https://github.com/bastienwirtz/homer
+  infraflow: services/applications/homer
+  offByDefault: true
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Homer is a simple page of links, built from one configuration file.
+
+## Strengths
+
+- Very little to run or maintain.
+- In infraflow the page [lists the applications that are on by itself](https://github.com/host39/infraflow/blob/main/services/applications/homer/service.yml).
+
+## Limits
+
+- It has [no sign-in of its own](https://github.com/host39/infraflow/blob/main/services/applications/homer/service.yml), so put something like [Authelia](../../access/authelia/) in front.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

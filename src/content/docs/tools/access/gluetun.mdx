@@ -1,0 +1,35 @@
+---
+title: Gluetun
+description: "Sends an application's internet traffic through a VPN."
+tool:
+  license: "MIT"
+  website: https://github.com/qdm12/gluetun
+  source: https://github.com/qdm12/gluetun
+  infraflow: services/applications/jellyfin
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Gluetun is a VPN client in a container. Other containers can use its network, so only they go through the VPN and the rest of the server does not.
+
+## Strengths
+
+- Has a kill switch. When the VPN is down, [the application behind it has no internet](https://github.com/host39/infraflow/blob/main/docs/VPN.md) instead of using your own connection.
+- Supports [many VPN providers](https://github.com/qdm12/gluetun), and your own WireGuard server.
+
+## Limits
+
+- It needs [the right to change its own network settings](https://github.com/host39/infraflow/blob/main/docs/VPN.md), which the other containers do not get.
+- An application behind it stops when the VPN container stops.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

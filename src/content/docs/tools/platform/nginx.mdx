@@ -1,0 +1,35 @@
+---
+title: nginx
+description: "The single entry point for every website of the lab."
+tool:
+  license: "BSD-2-Clause"
+  website: https://nginx.org
+  source: https://github.com/nginx/nginx
+  infraflow: services/applications/nginx
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+nginx is a web server. In a homelab it usually works as a reverse proxy, which receives every request and passes it to the right application.
+
+## Strengths
+
+- One place for certificates and security settings, instead of one for each application.
+- It can offer [a key exchange that resists quantum computers](https://github.com/host39/infraflow/blob/main/docs/ARCHITECTURE.md) to browsers that support it.
+
+## Limits
+
+- Each site needs its own piece of configuration. infraflow writes it for you.
+- In infraflow certificates come from a separate tool, [lego](../lego/).
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

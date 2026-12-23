@@ -1,0 +1,34 @@
+---
+title: Valkey
+description: "A fast in-memory store used as a cache."
+tool:
+  license: "BSD-3-Clause"
+  website: https://valkey.io
+  source: https://github.com/valkey-io/valkey
+  infraflow: services/applications/nextcloud
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Valkey keeps small pieces of data in memory. Applications use it as a cache and for queues. It started as a copy of Redis.
+
+## Strengths
+
+- Works in place of Redis for the applications here, which are Nextcloud, Immich, Paperless-ngx and PeerTube.
+- Developed in the open under a permissive license.
+
+## Limits
+
+- It is a helper for other applications and does nothing for you alone.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

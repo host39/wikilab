@@ -1,0 +1,20 @@
+---
+import { currentTool, formatDate } from "@/components/current-tool";
+
+const { verdict } = currentTool(Astro.locals);
+---
+
+{
+  verdict ? (
+    <>
+      <p>{verdict.summary}</p>
+      <p>Pros</p>
+      <ul>{verdict.pros.map((pro) => <li>{pro}</li>)}</ul>
+      <p>Cons</p>
+      <ul>{verdict.cons.map((con) => <li>{con}</li>)}</ul>
+      <p class="unwritten">Used for {verdict.usedFor}. Written {formatDate(verdict.date)}.</p>
+    </>
+  ) : (
+    <p class="unwritten">Not written yet. The owner of the lab has not reviewed this tool here.</p>
+  )
+}

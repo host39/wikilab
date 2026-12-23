@@ -1,0 +1,37 @@
+---
+title: Vaultwarden
+description: "A password server for the Bitwarden apps."
+tool:
+  license: "AGPL-3.0"
+  website: https://github.com/dani-garcia/vaultwarden
+  source: https://github.com/dani-garcia/vaultwarden
+  infraflow: services/applications/vaultwarden
+  runsWith: ["PostgreSQL"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Vaultwarden stores passwords for the official Bitwarden apps and browser extensions. They are encrypted on your devices first.
+
+## Strengths
+
+- Made to be [lighter than the official server](https://github.com/dani-garcia/vaultwarden).
+- Your master password [never reaches the server](https://github.com/host39/infraflow/blob/main/services/applications/vaultwarden/service.yml).
+
+## Limits
+
+- Nobody can reset a forgotten master password.
+- It is not made by Bitwarden, and [Bitwarden's support does not cover it](https://github.com/dani-garcia/vaultwarden).
+- If the server is lost without a backup, so are the passwords. Back this one up before anything else.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

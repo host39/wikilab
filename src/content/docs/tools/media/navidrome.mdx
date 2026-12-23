@@ -1,0 +1,35 @@
+---
+title: Navidrome
+description: "Your music collection, for the browser and Subsonic apps."
+tool:
+  license: "GPL-3.0"
+  website: https://www.navidrome.org
+  source: https://github.com/navidrome/navidrome
+  infraflow: services/applications/navidrome
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Navidrome streams the music files you own to a browser and to any phone app that speaks the Subsonic protocol.
+
+## Strengths
+
+- One small service with no separate database. Its makers say it [runs well on a Raspberry Pi Zero](https://www.navidrome.org/docs/overview/).
+- Works with many existing Subsonic apps, so you can choose the one you like.
+
+## Limits
+
+- It plays music files you already have. It is not a source of music.
+- There is a web player, and for a phone you pick a third-party Subsonic app.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

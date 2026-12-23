@@ -1,0 +1,39 @@
+---
+title: Immich
+description: "Photo and video backup from your phone, with search by face and content."
+tool:
+  license: "AGPL-3.0"
+  website: https://immich.app
+  source: https://github.com/immich-app/immich
+  infraflow: services/applications/immich
+  runsWith: ["Machine learning service", "PostgreSQL", "Valkey"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Immich backs up the photos and videos on your phone to your own server and shows them in a browser and in phone apps. A machine learning service finds faces and objects, so you can search for them.
+
+## Strengths
+
+- Faces and objects are recognized on your own server. [The models are downloaded once](https://github.com/host39/infraflow/blob/main/services/applications/immich/compose.yaml), on first use.
+- Machine learning can be switched off, which [lets it run with 4 GB of memory](https://docs.immich.app/install/requirements).
+
+## Limits
+
+- Photos are not end-to-end encrypted, so whoever runs the server can open them. [Ente](../ente/) makes the opposite choice.
+- It needs PostgreSQL with a vector search extension, so [infraflow](https://github.com/host39/infraflow/blob/main/services/applications/immich/compose.yaml) gives it a database image made for it instead of the plain one.
+- Its makers warn you to [keep other backups of your photos](https://github.com/immich-app/immich). Immich alone is not one.
+
+## Performance
+
+The makers ask for [at least 6 GB of memory and 2 processor cores](https://docs.immich.app/install/requirements), and recommend 8 GB and 4 cores.
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

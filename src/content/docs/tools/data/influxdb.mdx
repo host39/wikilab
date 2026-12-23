@@ -1,0 +1,35 @@
+---
+title: InfluxDB
+description: "Stores measurements over time, such as sensor history."
+tool:
+  license: "MIT"
+  website: https://www.influxdata.com
+  source: https://github.com/influxdata/influxdb
+  infraflow: services/applications/influxdb
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+InfluxDB is a database for values that change over time. In a homelab it often holds the history of sensors.
+
+## Strengths
+
+- Comes with its own website for charts and queries.
+- [Home Assistant](../../life/home-assistant/) can write to it directly.
+
+## Limits
+
+- There are two current lines. infraflow uses version 2, because [Home Assistant supports it fully](https://github.com/host39/infraflow/blob/main/services/applications/influxdb/service.yml), while the makers also offer version 3.
+- Version 2 is queried in Flux, a language of its own.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

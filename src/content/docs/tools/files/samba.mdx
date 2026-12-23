@@ -1,0 +1,35 @@
+---
+title: Samba
+description: "Network folders for Windows, macOS, Linux and phones."
+tool:
+  license: "GPL-3.0"
+  website: https://www.samba.org
+  source: https://github.com/samba-team/samba
+  infraflow: services/applications/samba
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Samba shares folders over the network with SMB, the protocol Windows uses, so they open in the normal file manager.
+
+## Strengths
+
+- Nothing to install on most computers, because Windows, macOS and Linux file managers understand it.
+- Each person can have [a private folder next to a shared one](https://github.com/host39/infraflow/blob/main/services/applications/samba/service.yml).
+
+## Limits
+
+- It is not a website, so it cannot sit behind a web proxy like the other applications. [infraflow](https://github.com/host39/infraflow/blob/main/services/applications/samba/compose.yaml) opens its port on the private network only.
+- It shows files where they are and keeps no copy on your device, so you need a connection to work with them.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

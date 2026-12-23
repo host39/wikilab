@@ -1,0 +1,35 @@
+---
+title: Euro-Office
+description: "Documents, sheets and slides edited together in the browser."
+tool:
+  license: "AGPL-3.0 with additional terms"
+  website: https://github.com/Euro-Office
+  source: https://github.com/Euro-Office/DocumentServer
+  infraflow: services/applications/eurooffice
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Euro-Office is an editor for text documents, spreadsheets and presentations that several people can use at the same time. It is based on ONLYOFFICE.
+
+## Strengths
+
+- Opens and edits office files in the browser, with nothing to install on each computer.
+- The files stay where they are, in [Nextcloud](../nextcloud/).
+
+## Limits
+
+- It [does not work alone](https://github.com/Euro-Office/DocumentServer) and needs a platform such as Nextcloud that stores the files.
+- The makers describe the community container image, which infraflow uses, as [meant for testing and contributing](https://github.com/Euro-Office/DocumentServer). They point to the Nextcloud Office builds for production.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

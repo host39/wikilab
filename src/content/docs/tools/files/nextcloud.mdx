@@ -1,0 +1,38 @@
+---
+title: Nextcloud
+description: "Files, calendars and contacts on your own server."
+tool:
+  license: "AGPL-3.0"
+  website: https://nextcloud.com
+  source: https://github.com/nextcloud/server
+  infraflow: services/applications/nextcloud
+  runsWith: ["PostgreSQL", "Valkey", "Background jobs"]
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Nextcloud keeps your files in step between devices and lets you share them. Calendars, contacts and many other features come as apps inside it.
+
+## Strengths
+
+- One place for files, calendars and contacts, with apps for phones and computers.
+- Office files can be edited in the browser when it is connected to an editor such as [Euro-Office](../euro-office/).
+
+## Limits
+
+- Major versions need a planned upgrade. [infraflow never proposes them by itself](https://github.com/host39/infraflow/blob/main/docs/UPDATES.md).
+- The first start installs it and [takes a few minutes](https://github.com/host39/infraflow/blob/main/services/applications/nextcloud/service.yml).
+
+## Performance
+
+The makers say memory use varies greatly, and recommend [at least 512 MB per process](https://docs.nextcloud.com/server/latest/admin_manual/installation/system_requirements.html).
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

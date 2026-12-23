@@ -1,0 +1,36 @@
+---
+title: Glances
+description: "What the server is doing right now."
+tool:
+  license: "LGPL-3.0"
+  website: https://nicolargo.github.io/glances/
+  source: https://github.com/nicolargo/glances
+  infraflow: services/applications/glances
+  offByDefault: true
+---
+
+import { ToolFacts, ToolMeasurements, ToolVerdict } from "@/components";
+
+<ToolFacts />
+
+## What It Does
+
+Glances shows processor, memory, network and processes on one page.
+
+## Strengths
+
+- Answers the question of what is slowing the server down at this moment.
+
+## Limits
+
+- To show the server's processes it [has to see all of them](https://github.com/host39/infraflow/blob/main/services/applications/glances/compose.yaml), which is more than most containers may see.
+- It has [no sign-in of its own](https://github.com/host39/infraflow/blob/main/services/applications/glances/service.yml) in this setup.
+- It shows the present. For history and alerts you need another tool.
+
+## Performance
+
+<ToolMeasurements />
+
+## Owner's Verdict
+
+<ToolVerdict />

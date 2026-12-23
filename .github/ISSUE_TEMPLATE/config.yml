@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the site
+    url: https://host39.github.io/wikilab/
+    about: Check whether the topic is already there.
