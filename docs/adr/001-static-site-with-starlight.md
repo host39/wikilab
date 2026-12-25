@@ -29,7 +29,7 @@ and publish the result on GitHub Pages.
 | Convention | Here |
 | --- | --- |
 | README header, `docs/brand`, `CLAUDE.md`, `AGENTS.md`, ADRs, `docs/product` | Yes |
-| pnpm, Node 22, seven-day wait for new versions, Dependabot, pinned actions, workflow audit | Yes |
+| pnpm, Node 22, the rules for new versions, Dependabot, pinned actions, workflow audit | Yes |
 | markdownlint, `.editorconfig` | Yes |
 | Rust workspace, API, database, contracts, sign-in, containers, native shells | No, there is no backend or app |
 | `apps/` and `packages/` folders | No, one site at the root is simpler |
