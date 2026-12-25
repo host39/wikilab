@@ -65,6 +65,6 @@ Outfit 600 for headings and the wordmark, Inter for body text (17 px, about 70 c
 
 `scripts/build_kit.py` writes every logo, icon, banner and swatch file from one geometry (needs fonttools, uharfbuzz, cairosvg, pillow and the Outfit and Inter fonts).
 
-## Trademark
+## Branding Permissions
 
-The wikilab™ name and logo are trademarks of this project. The image files in this folder carry no license, and nobody may use them for another project. See [TRADEMARKS.md](../../TRADEMARKS.md).
+See [BRANDING.md](../../BRANDING.md) for logo and icon reuse, including in forks.
