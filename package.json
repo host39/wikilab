@@ -15,16 +15,16 @@
     "check": "pnpm check:markdown && pnpm check:content && pnpm check:types && pnpm build && pnpm check:links"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.3",
+    "@astrojs/starlight": "0.43.4",
     "@fontsource-variable/inter": "^5.3.0",
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@fontsource-variable/outfit": "^5.3.0",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "markdownlint-cli": "0.50.1",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
