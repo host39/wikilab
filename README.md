@@ -38,3 +38,5 @@ A community-maintained getting-started guide to homelabs, and the documentation 
 ## Brand
 
 The logo, icons, colours and fonts are in [`docs/brand`](docs/brand/README.md).
+
+The wikilab™ name and logo are trademarks of this project and may not be used for another one. See [TRADEMARKS.md](TRADEMARKS.md) before using them anywhere else.
