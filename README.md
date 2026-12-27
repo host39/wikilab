@@ -7,8 +7,8 @@
 # wikilab
 
 [![Checks](https://github.com/host39/wikilab/actions/workflows/checks.yml/badge.svg)](https://github.com/host39/wikilab/actions/workflows/checks.yml)
-[![Website](https://img.shields.io/badge/website-host39.github.io%2Fwikilab-3D6B55)](https://host39.github.io/wikilab/)
-[![Open issues](https://img.shields.io/github/issues/host39/wikilab?color=3D6B55)](https://github.com/host39/wikilab/issues)
+[![Website](https://img.shields.io/badge/website-host39.github.io%2Fwikilab-1B6FA8)](https://host39.github.io/wikilab/)
+[![Open issues](https://img.shields.io/github/issues/host39/wikilab?color=1B6FA8)](https://github.com/host39/wikilab/issues)
 [![Astro](https://img.shields.io/badge/Astro-Starlight-BC52EE?logo=astro&logoColor=white)](https://starlight.astro.build/)
 
 </div>

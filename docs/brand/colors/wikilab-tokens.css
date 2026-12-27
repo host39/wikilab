@@ -1,18 +1,18 @@
-/* wikilab brand kit v1 (December 2026), Field notebook mark. Sits under the Host39 org kit (host39/.github docs/brand).
+/* wikilab brand kit, notebook mark. Sits under the Host39 org kit (host39/.github docs/brand).
    Text tokens meet WCAG AA (4.5:1) on --wl-bg and --wl-surface in both themes. */
 :root {
   color-scheme: light dark;
   /* Brand core, for the logo and artwork only */
   --wl-ink: #23303A;        /* Host39 Ink */
   --wl-paper: #F7F5F0;      /* Host39 Paper */
-  --wl-ember: #E07A5F;      /* Host39 power dot */
-  --wl-sage: #6FA287;       /* Host39 Sage: the notebook band and ribbon, never text on light */
+  --wl-orange: #F0642F;      /* Host39 power dot */
+  --wl-sky: #3AA9E8;       /* Host39 Sky: the notebook band and ribbon, never text on light */
 
-  /* Product accent: Lab sage (links, buttons, focus, "lab" in the wordmark) */
-  --wl-accent: light-dark(#3D6B55, #8EC3A7);
-  --wl-accent-hover: light-dark(#2F5644, #A6D3BA);
+  /* Product accent: Lab blue (links, buttons, focus, "lab" in the wordmark) */
+  --wl-accent: light-dark(#1B6FA8, #6CC0EE);
+  --wl-accent-hover: light-dark(#155A89, #A9DBF5);
   --wl-on-accent: light-dark(#F7F5F0, #1B242C);
-  --wl-accent-soft: light-dark(#E7EFE9, #24352D);
+  --wl-accent-soft: light-dark(#E6F3FC, #173246);
 
   /* Reading surfaces */
   --wl-bg: light-dark(#F7F5F0, #1B242C);
